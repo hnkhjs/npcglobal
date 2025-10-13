@@ -1,0 +1,65 @@
+{
+  "products": [
+    {
+      "category": "포장재료 (Packing Materials)",
+      "items": [
+        {
+          "model": "버블랩",
+          "specifications": "다양한 두께",
+          "material": "PE",
+          "features": "충격 흡수 포장재",
+          "image_url": "/images/products/packing/bubble-wrap.jpg"
+        },
+        {
+          "model": "에어캡",
+          "specifications": "10mm, 20mm, 30mm",
+          "material": "PE",
+          "features": "공기 주입형 포장재",
+          "image_url": "/images/products/packing/air-cap.jpg"
+        },
+        {
+          "model": "스티로폼",
+          "specifications": "다양한 크기",
+          "material": "EPS",
+          "features": "충격 흡수 및 보온",
+          "image_url": "/images/products/packing/styrofoam.jpg"
+        },
+        {
+          "model": "포장테이프",
+          "specifications": "48mm, 50mm",
+          "material": "PP",
+          "features": "강력한 접착력",
+          "image_url": "/images/products/packing/packing-tape.jpg"
+        },
+        {
+          "model": "뽁뽁이",
+          "specifications": "다양한 크기",
+          "material": "PE",
+          "features": "가벼운 포장재",
+          "image_url": "/images/products/packing/packing-peanuts.jpg"
+        },
+        {
+          "model": "포장지",
+          "specifications": "다양한 두께",
+          "material": "종이",
+          "features": "친환경 포장재",
+          "image_url": "/images/products/packing/wrapping-paper.jpg"
+        },
+        {
+          "model": "파티박스",
+          "specifications": "다양한 크기",
+          "material": "종이",
+          "features": "깔끔한 포장용 박스",
+          "image_url": "/images/products/packing/parcel-box.jpg"
+        },
+        {
+          "model": "라벨지",
+          "specifications": "다양한 크기",
+          "material": "종이",
+          "features": "주소 및 정보 표시용",
+          "image_url": "/images/products/packing/label-sticker.jpg"
+        }
+      ]
+    }
+  ]
+}

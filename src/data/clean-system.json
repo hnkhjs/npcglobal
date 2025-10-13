@@ -1,0 +1,79 @@
+{
+  "products": [
+    {
+      "category": "NCS(NPCGLOBAL Clean System)",
+      "items": [
+        {
+          "model": "NWB-120L-2",
+          "specifications": "504×567×923.5mm",
+          "material": "HD PE",
+          "features": "대용량 쓰레기통",
+          "image_url": "/images/products/clean/nwb-120l-2.jpg"
+        },
+        {
+          "model": "NWB-60L-2",
+          "specifications": "400×510×780mm",
+          "material": "HD PE",
+          "features": "중형 쓰레기통",
+          "image_url": "/images/products/clean/nwb-60l-2.jpg"
+        },
+        {
+          "model": "NWB-120(댐퍼)",
+          "specifications": "485×550×950mm",
+          "material": "H/D PE",
+          "features": "댐퍼 내장형 쓰레기통",
+          "image_url": "/images/products/clean/nwb-120-damper.jpg"
+        },
+        {
+          "model": "NWB-120(폐달)",
+          "specifications": "487×603×935mm",
+          "material": "BODY,LID: H/D PE, PEDAL, CONNECTOR: ABS",
+          "features": "폐달 내장형 쓰레기통",
+          "image_url": "/images/products/clean-/nwb-120-pedal.jpg"
+        },
+        {
+          "model": "NWB 660",
+          "specifications": "1360×765×1235mm",
+          "material": "H/D PE",
+          "features": "대형 쓰레기통",
+          "image_url": "/images/products/clean/clean-nwb-660.jpg"
+        },
+        {
+          "model": "NWB 25",
+          "specifications": "300×300×407mm",
+          "material": "HDPE, PPC, PC",
+          "features": "소형 쓰레기통",
+          "image_url": "/images/products/clean/clean-nwb-25.jpg"
+        },
+        {
+          "model": "NWB-40L",
+          "specifications": "403×463×478mm",
+          "material": "HD PE",
+          "features": "중소형 쓰레기통",
+          "image_url": "/images/products/clean/clean-nwb-40l.jpg"
+        },
+        {
+          "model": "NWB 240",
+          "specifications": "585×715×1075mm",
+          "material": "H/D PE",
+          "features": "중대형 쓰레기통",
+          "image_url": "/images/products/clean/clean-nwb-240.jpg"
+        },
+        {
+          "model": "NWB-1000L",
+          "specifications": "1360×1070×1360mm",
+          "material": "H/D PE",
+          "features": "초대형 쓰레기통",
+          "image_url": "/images/products/clean/clean-nwb-1000l.jpg"
+        },
+        {
+          "model": "NWB 1100",
+          "specifications": "1360×1070×1465mm",
+          "material": "H/D PE",
+          "features": "초대형 쓰레기통",
+          "image_url": "/images/products/clean/clean-nwb-1100.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Professional Theme Colors */
+:root {
+  --color-primary: #2C3E50;      /* Navy Blue - 메인 컬러 */
+  --color-secondary: #ECF0F1;    /* Light Gray - 서브 컬러 */
+  --color-accent: #E67E22;       /* Orange - 포인트 컬러 */
+  --color-neutral-dark: #34495E; /* Deep Gray - 중립색 */
+  --color-neutral-light: #FFFFFF; /* White - 중립색 */
+  --color-text-primary: #2C3E50;   /* 텍스트 메인 */
+  --color-text-secondary: #34495E; /* 텍스트 서브 */
+  --color-text-muted: #7F8C8D;     /* 텍스트 보조 */
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -13,4 +25,68 @@
 
 .animate-fade-in {
   animation: fadeIn 1s ease-in-out;
+}
+
+/* Custom Theme Classes */
+.bg-theme-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-theme-secondary {
+  background-color: var(--color-secondary);
+}
+
+.bg-theme-accent {
+  background-color: var(--color-accent);
+}
+
+.text-theme-primary {
+  color: var(--color-primary);
+}
+
+.text-theme-secondary {
+  color: var(--color-text-secondary);
+}
+
+.text-theme-muted {
+  color: var(--color-text-muted);
+}
+
+.border-theme-primary {
+  border-color: var(--color-primary);
+}
+
+.border-theme-accent {
+  border-color: var(--color-accent);
+}
+
+.hover\:bg-theme-primary:hover {
+  background-color: var(--color-primary);
+}
+
+.hover\:bg-theme-accent:hover {
+  background-color: var(--color-accent);
+}
+
+/* Button Styles */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-neutral-light);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #1a252f;
+  transform: translateY(-1px);
+}
+
+.btn-accent {
+  background-color: var(--color-accent);
+  color: var(--color-neutral-light);
+  transition: all 0.3s ease;
+}
+
+.btn-accent:hover {
+  background-color: #d35400;
+  transform: translateY(-1px);
 }

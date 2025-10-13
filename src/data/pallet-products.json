@@ -1,0 +1,717 @@
+{
+  "products": [
+    {
+      "category": "자동화창고 전용 파렛트 (Pallet For Automated Warehouse)",
+      "items": [
+        {
+          "model": "AT4 110·110R",
+          "specifications": "1,100×1,100×150mm",
+          "long_side": "A:245, B:305mm",
+          "short_side": "A:245, B:305mm",
+          "height": "H:65mm",
+          "weight": "31.4Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-at4-110-110r.jpg"
+        },
+        {
+          "model": "AT4 117·117",
+          "specifications": "1,170×1,170×150mm",
+          "long_side": "A:245, B:305mm",
+          "short_side": "A:245, B:305mm",
+          "height": "H:70mm",
+          "weight": "38.5Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-at4-117-117.jpg"
+        },
+        {
+          "model": "AT4 150·130",
+          "specifications": "1,500×1,300×160mm",
+          "long_side": "A:294, B:430mm",
+          "short_side": "A:294, B:430mm",
+          "height": "H:70mm",
+          "weight": "70.7Kg",
+          "material": "PPC",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-at4-150-130.jpg"
+        },
+        {
+          "model": "AT4 135·110",
+          "specifications": "1,350×1,100×150mm",
+          "long_side": "A:245, B:305mm",
+          "short_side": "A:245, B:305mm",
+          "height": "H:65mm",
+          "weight": "42Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-at4-135-110.jpg"
+        },
+        {
+          "model": "AT4F 130·130",
+          "specifications": "1,300×1,300×150mm",
+          "long_side": "A:260, B:380mm",
+          "short_side": "A:260, B:380mm",
+          "height": "H:70mm",
+          "weight": "38.5Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-at4f-130-130.jpg"
+        },
+        {
+          "model": "AM2 130·110",
+          "specifications": "1,300×1,100×140mm",
+          "long_side": "A:245, B:305mm",
+          "short_side": "",
+          "height": "H:65mm",
+          "weight": "41Kg",
+          "material": "H/D PE",
+          "features": "2방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-am2-130-110.jpg"
+        },
+        {
+          "model": "AT4 130·110H",
+          "specifications": "1,300×1,100×150mm",
+          "long_side": "A:270, B:350mm",
+          "short_side": "A:245, B:300mm",
+          "height": "H:70mm",
+          "weight": "41Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-at4-130-110h.jpg"
+        },
+        {
+          "model": "AT4 120·120",
+          "specifications": "1,200×1,200×150mm",
+          "long_side": "A:245, B:305mm",
+          "short_side": "A:245, B:305mm",
+          "height": "H:70mm",
+          "weight": "39Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-at4-120-120.jpg"
+        },
+        {
+          "model": "AT4 120·100R",
+          "specifications": "1,200×1,000×150mm",
+          "long_side": "A:245, B:305mm",
+          "short_side": "A:245, B:305mm",
+          "height": "H:70mm",
+          "weight": "29.5Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-at4-120-100r.jpg"
+        }
+      ]
+    },
+    {
+      "category": "자동화 및 중(重)하중용 양면사용 파렛트 (Reversible Pallet For Automation And Heavy Duty Service)",
+      "items": [
+        {
+          "model": "파렛트 2호",
+          "specifications": "1,100×900×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:190, B:310mm",
+          "height": "H:80mm",
+          "weight": "24Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-2.jpg"
+        },
+        {
+          "model": "파렛트 3호",
+          "specifications": "1,100×1,100×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:240, B:310mm",
+          "height": "H:80mm",
+          "weight": "25Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-3.jpg"
+        },
+        {
+          "model": "파렛트 4호",
+          "specifications": "1,200×1,200×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:240, B:310mm",
+          "height": "H:80mm",
+          "weight": "32Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-4.jpg"
+        },
+        {
+          "model": "파렛트 5호",
+          "specifications": "1,290×970×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:190, B:310mm",
+          "height": "H:80mm",
+          "weight": "29Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-5.jpg"
+        },
+        {
+          "model": "파렛트 6호",
+          "specifications": "1,350×1,100×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:240, B:310mm",
+          "height": "H:80mm",
+          "weight": "31.7Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-6.jpg"
+        },
+        {
+          "model": "파렛트 7호",
+          "specifications": "1,200×1,000×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:190, B:310mm",
+          "height": "H:80mm",
+          "weight": "26.2Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-7.jpg"
+        },
+        {
+          "model": "파렛트 7-1호",
+          "specifications": "1,200×1,000×150mm",
+          "long_side": "A:250, B:280mm",
+          "short_side": "A:240, B:220mm",
+          "height": "H:83mm",
+          "weight": "28.8Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-7-1.jpg"
+        },
+        {
+          "model": "파렛트 8호",
+          "specifications": "1,200×940×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:230, B:230mm",
+          "height": "H:80mm",
+          "weight": "24.9Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-8.jpg"
+        },
+        {
+          "model": "파렛트 9호",
+          "specifications": "1,250×1,100×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:240, B:310mm",
+          "height": "H:80mm",
+          "weight": "28.7Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-9.jpg"
+        },
+        {
+          "model": "파렛트 10호",
+          "specifications": "1,000×900×140mm",
+          "long_side": "A:190, B:310mm",
+          "short_side": "A:190, B:310mm",
+          "height": "H:80mm",
+          "weight": "22Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-10.jpg"
+        },
+        {
+          "model": "파렛트 11호",
+          "specifications": "1,200×1,100×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:240, B:310mm",
+          "height": "H:80mm",
+          "weight": "27.5Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-11.jpg"
+        },
+        {
+          "model": "파렛트 12호",
+          "specifications": "1,160×1,100×140mm",
+          "long_side": "A:240, B:310mm",
+          "short_side": "A:240, B:310mm",
+          "height": "H:80mm",
+          "weight": "28Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-12.jpg"
+        },
+        {
+          "model": "파렛트 13호",
+          "specifications": "1,000×800×140mm",
+          "long_side": "A:190, B:310mm",
+          "short_side": "A:200, B:100mm",
+          "height": "H:80mm",
+          "weight": "18Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-13.jpg"
+        },
+        {
+          "model": "파렛트 14호",
+          "specifications": "1,000×1,000×140mm",
+          "long_side": "A:190, B:310mm",
+          "short_side": "A:190, B:310mm",
+          "height": "H:80mm",
+          "weight": "23Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1.2Ton",
+          "image_url": "/images/products/pallet/pallet-14.jpg"
+        }
+      ]
+    },
+    {
+      "category": "중(中)하중용 양면사용 파렛트 - 그릴형 (Reversible Pallet For Medium Duty Service - Grilled Type)",
+      "items": [
+        {
+          "model": "GT4F 105·105",
+          "specifications": "1,050×1,050×150mm",
+          "long_side": "A:245, B:328mm",
+          "short_side": "A:221, B:328mm",
+          "height": "H:90mm",
+          "weight": "22.6Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-gt4f-105-105.jpg"
+        },
+        {
+          "model": "GT4F 130·110",
+          "specifications": "1,300×1,100×150mm",
+          "long_side": "A:280, B:410mm",
+          "short_side": "A:242, B:320mm",
+          "height": "H:82mm",
+          "weight": "28.2Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-gt4f-130-110.jpg"
+        },
+        {
+          "model": "GT4F 120·120",
+          "specifications": "1,200×1,200×150mm",
+          "long_side": "A:276, B:328mm",
+          "short_side": "A:276, B:328mm",
+          "height": "H:90mm",
+          "weight": "23.8Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-gt4f-120-120.jpg"
+        },
+        {
+          "model": "GT4F 120·100R",
+          "specifications": "1,200×1,000×150mm",
+          "long_side": "A:260, B:200mm",
+          "short_side": "A:260, B:200mm",
+          "height": "H:90mm",
+          "weight": "17.5Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-gt4f-120-100r.jpg"
+        },
+        {
+          "model": "GT4F 120·90",
+          "specifications": "1,200×900×140mm",
+          "long_side": "A:245, B:355mm",
+          "short_side": "A:245, B:220mm",
+          "height": "H:80mm",
+          "weight": "22Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-gt4f-120-90.jpg"
+        },
+        {
+          "model": "GT4F 110·110K",
+          "specifications": "1,100×1,100×150mm",
+          "long_side": "A:260, B:200mm",
+          "short_side": "A:260, B:200mm",
+          "height": "H:90mm",
+          "weight": "20Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-gt4f-110-110k.jpg"
+        },
+        {
+          "model": "GT4F 110·110·14",
+          "specifications": "1,100×1,100×140mm",
+          "long_side": "A:245, B:305mm",
+          "short_side": "A:245, B:305mm",
+          "height": "H:80mm",
+          "weight": "20.6Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-gt4f-110-110-14.jpg"
+        }
+      ]
+    },
+    {
+      "category": "중(中)하중용 편면사용 파렛트 - 핸드카형 (Non-Reversible Pallet For Medium Duty Service - Hand Lift)",
+      "items": [
+        {
+          "model": "HT4F 120·110",
+          "specifications": "1,200×1,100×150mm",
+          "long_side": "A:245, B:305mm",
+          "short_side": "A:245, B:305mm",
+          "height": "H:90mm",
+          "weight": "24.9Kg",
+          "material": "H/D PE",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ht4f-120-110.jpg"
+        },
+        {
+          "model": "HT4F 120·100",
+          "specifications": "1,200×1,000×150mm",
+          "long_side": "A:265, B:200mm",
+          "short_side": "A:265, B:200mm",
+          "height": "H:90mm",
+          "weight": "20Kg",
+          "material": "H/D PE",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ht4f-120-100.jpg"
+        },
+        {
+          "model": "HT4F 120·100R",
+          "specifications": "1,200×1,000×150mm",
+          "long_side": "A:265, B:200mm",
+          "short_side": "A:265, B:200mm",
+          "height": "H:90mm",
+          "weight": "17.5Kg",
+          "material": "H/D PE",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ht4f-120-100r.jpg"
+        },
+        {
+          "model": "HT4F 110·110",
+          "specifications": "1,100×1,100×150mm",
+          "long_side": "A:245, B:305mm",
+          "short_side": "A:245, B:305mm",
+          "height": "H:90mm",
+          "weight": "24Kg",
+          "material": "H/D PE",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ht4f-110-110.jpg"
+        },
+        {
+          "model": "HT4F 110·110R",
+          "specifications": "1,100×1,100×150mm",
+          "long_side": "A:265, B:200mm",
+          "short_side": "A:265, B:200mm",
+          "height": "H:90mm",
+          "weight": "17.5Kg",
+          "material": "H/D PE",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ht4f-110-110r.jpg"
+        },
+        {
+          "model": "HT4 110·110K",
+          "specifications": "1,100×1,100×150mm",
+          "long_side": "A:260, B:200mm",
+          "short_side": "A:260, B:200mm",
+          "height": "H:90mm",
+          "weight": "19Kg",
+          "material": "H/D PE",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ht4-110-110k.jpg"
+        },
+        {
+          "model": "HOP2 110·80",
+          "specifications": "1,100×800×130mm",
+          "long_side": "",
+          "short_side": "A:220, B:180mm",
+          "height": "H:95mm",
+          "weight": "16Kg",
+          "material": "H/D PE",
+          "features": "2방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-hop2-110-80.jpg"
+        },
+        {
+          "model": "HTP4 1103·803",
+          "specifications": "1,103×803×150mm",
+          "long_side": "A:250, B:220mm",
+          "short_side": "A:202, B:220mm",
+          "height": "H:90mm",
+          "weight": "16.8Kg",
+          "material": "H/D PE",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-htp4-1103-803.jpg"
+        },
+        {
+          "model": "HT4 110·74",
+          "specifications": "1,100×740×140mm",
+          "long_side": "A:260, B:200mm",
+          "short_side": "A:210, B:152mm",
+          "height": "H:95mm",
+          "weight": "13.3Kg",
+          "material": "H/D PE",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ht4-110-74.jpg"
+        }
+      ]
+    },
+    {
+      "category": "중(中)하중용 양면사용 파렛트 - 평면형 (Reversible Pallet For Medium Duty Service - Plate Type)",
+      "items": [
+        {
+          "model": "TP4 76·76",
+          "specifications": "760×760×150mm",
+          "long_side": "A:205, B:190mm",
+          "short_side": "A:205, B:190mm",
+          "height": "H:91mm",
+          "weight": "15Kg",
+          "material": "PPC",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 600kg",
+          "image_url": "/images/products/pallet/pallet-tp4-76-76.jpg"
+        },
+        {
+          "model": "TP4 95.65-1",
+          "specifications": "950×650×150mm",
+          "long_side": "A:265, B:200mm",
+          "short_side": "A:185, B:140mm",
+          "height": "H:90mm",
+          "weight": "12.5Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-tp4-95-65-1.jpg"
+        },
+        {
+          "model": "TP4 110·110",
+          "specifications": "1,100×1,100×150mm",
+          "long_side": "A:272, B:327mm",
+          "short_side": "A:272, B:327mm",
+          "height": "H:77mm",
+          "weight": "20Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-tp4-110-110.jpg"
+        },
+        {
+          "model": "TP4 128·96",
+          "specifications": "1,280×961×140mm",
+          "long_side": "A:250, B:330mm",
+          "short_side": "A:220, B:250mm",
+          "height": "H:70mm",
+          "weight": "26.1Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-tp4-128-96.jpg"
+        },
+        {
+          "model": "TP4 1103·803",
+          "specifications": "1,103×803×150mm",
+          "long_side": "A:250, B:220mm",
+          "short_side": "A:202, B:220mm",
+          "height": "H:90mm",
+          "weight": "18.1Kg",
+          "material": "H/D PE",
+          "features": "4방차입 양면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-tp4-1103-803.jpg"
+        }
+      ]
+    },
+    {
+      "category": "N-PACK (엔피씨글로벌 컨테이너파렛트시스템) (Returnable Packaging System)",
+      "items": [
+        {
+          "model": "N-PACK1130(버블시트)",
+          "capacity": "900ℓ",
+          "external_dimensions": "1100×1100×1130mm",
+          "internal_dimensions": "1020×1020×869mm",
+          "total_weight": "29.6Kg",
+          "pallet_specifications": "1100×1100×130mm",
+          "fork_insertion": "4방차입형",
+          "fork_height": "90mm",
+          "packaging_weight": "500Kg이하",
+          "stacking_levels": "3단 이하",
+          "features": "단푸라시트, 3중골판지소재 선택가능",
+          "image_url": "/images/products/pallet/pallet-npack-1130.jpg"
+        },
+        {
+          "model": "N-PACK1130-D(버블시트)",
+          "capacity": "900ℓ",
+          "external_dimensions": "1100×1100×1130mm",
+          "internal_dimensions": "1020×1020×869mm",
+          "total_weight": "29.6Kg",
+          "pallet_specifications": "1100×1100×130mm",
+          "fork_insertion": "4방차입형",
+          "fork_height": "90mm",
+          "packaging_weight": "500Kg이하",
+          "stacking_levels": "3단 이하",
+          "features": "단푸라시트, 3중골판지소재 선택가능, 전면에 개방가능한 도어有",
+          "image_url": "/images/products/pallet/pallet-npack-1130-d.jpg"
+        },
+        {
+          "model": "N-PACK780(버블시트)",
+          "capacity": "550ℓ",
+          "external_dimensions": "1100×1100×780mm",
+          "internal_dimensions": "1020×1020×520mm",
+          "total_weight": "24.8Kg",
+          "pallet_specifications": "1100×1100×130mm",
+          "fork_insertion": "4방차입형",
+          "fork_height": "90mm",
+          "packaging_weight": "300Kg이하",
+          "stacking_levels": "4단 이하",
+          "features": "단푸라시트, 3중골판지소재 선택가능",
+          "image_url": "/images/products/pallet/pallet-npack-780.jpg"
+        }
+      ]
+    },
+    {
+      "category": "수출용 초경량 ECO 파렛트 (One-way Export Eco Pallet)",
+      "items": [
+        {
+          "model": "HO4 100·100E-3",
+          "specifications": "1,000×1,000×122mm",
+          "long_side": "A:230, B:200mm",
+          "short_side": "A:230, B:200mm",
+          "height": "H:90mm",
+          "weight": "5.9Kg",
+          "material": "PPC",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ho4-100-100e-3.jpg"
+        },
+        {
+          "model": "HO4 100.100E-5",
+          "specifications": "1,000×1,000×122mm",
+          "long_side": "A:230, B:200mm",
+          "short_side": "A:230, B:200mm",
+          "height": "H:89mm",
+          "weight": "6.95Kg",
+          "material": "PPC",
+          "features": "4방차입 편면 사용형, 사각발굽 사용",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ho4-100-100e-5.jpg"
+        },
+        {
+          "model": "HO4 109·82E",
+          "specifications": "1,090×820×128mm",
+          "long_side": "A:260, B:200mm",
+          "short_side": "A:220, B:200mm",
+          "height": "H:90mm",
+          "weight": "6.6Kg",
+          "material": "PPC",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ho4-109-82e.jpg"
+        },
+        {
+          "model": "HO4 109·94E",
+          "specifications": "1,090×940×128mm",
+          "long_side": "A:260, B:200mm",
+          "short_side": "A:265, B:190mm",
+          "height": "H:90mm",
+          "weight": "8.3Kg",
+          "material": "PPC",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ho4-109-94e.jpg"
+        },
+        {
+          "model": "HO2 1035·830E",
+          "specifications": "1,035×830×110mm",
+          "long_side": "A:270, B:180mm",
+          "short_side": "A:165, B:100mm",
+          "height": "H:90mm",
+          "weight": "5kg",
+          "material": "PPC",
+          "features": "2방차입 편면 사용형",
+          "load_capacity": "적재하중 : 800kg, 핸드카사용시 : 2방차입, 지게차사용시 : 4방차입",
+          "image_url": "/images/products/pallet/pallet-ho2-1035-830e.jpg"
+        },
+        {
+          "model": "HO4 114·114·13E",
+          "specifications": "1,140×1,140×131mm",
+          "long_side": "A:250, B:200mm",
+          "short_side": "A:250, B:200mm",
+          "height": "H:89mm",
+          "weight": "10.28Kg",
+          "material": "PPC",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ho4-114-114-13e.jpg"
+        },
+        {
+          "model": "HO4 113·96EN",
+          "specifications": "1,130×960×120mm",
+          "long_side": "A:250, B:210mm",
+          "short_side": "A:250, B:200mm",
+          "height": "H:90mm",
+          "weight": "7.7Kg",
+          "material": "PPC",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ho4-113-96en.jpg"
+        },
+        {
+          "model": "HO4 112·112E",
+          "specifications": "1,120×1,120×105mm",
+          "long_side": "A:240, B:240mm",
+          "short_side": "A:240, B:240mm",
+          "height": "H:72mm",
+          "weight": "6.5Kg",
+          "material": "PPC",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ho4-112-112e.jpg"
+        },
+        {
+          "model": "HO4 110·110·13E-2,3",
+          "specifications": "1,100×1,100×130mm",
+          "long_side": "A:250, B:200mm",
+          "short_side": "A:250, B:200mm",
+          "height": "H:90mm",
+          "weight": "9.2Kg",
+          "material": "PPC",
+          "features": "4방차입 편면 사용형",
+          "load_capacity": "적재하중 : 1Ton",
+          "image_url": "/images/products/pallet/pallet-ho4-110-110-13e-2-3.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -7,25 +7,25 @@ import Footer from '@/components/Footer'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://hnkcreate.com'),
-  title: 'hnkcreate - 웹사이트 제작 전문회사',
-  description: '브랜딩이 살아있는 반응형 홈페이지, B2B 기업 사이트, 랜딩 페이지까지. 성과를 만드는 웹사이트 제작은 hnkcreate.',
+  metadataBase: new URL('https://npcglobal.co.kr'),
+  title: '엔피씨글로벌(주) - 맞춤 물류환경 솔루션',
+  description: '플라스틱 팰릿, 플라스틱 박스, 사무용품, 청소용품, 포장재료까지. 고객의 맞춤 물류환경 솔루션을 제공하는 엔피씨글로벌(주).',
   keywords: [
-    'hnkcreate',
-    '웹사이트 제작',
-    '홈페이지 제작',
-    '기업 홈페이지',
-    '웹디자인',
-    '리브랜딩',
-    'UI/UX',
-    'Next.js',
-    'React',
-    '퍼포먼스 최적화',
-    'SEO'
+    '엔피씨글로벌',
+    '플라스틱 팰릿',
+    '플라스틱 박스',
+    '물류솔루션',
+    '사무용품',
+    '의자',
+    '책상',
+    '청소용품',
+    '포장재료',
+    '물류환경',
+    '부산글로벌'
   ],
-  authors: [{ name: 'hnkcreate' }],
-  creator: 'hnkcreate',
-  publisher: 'hnkcreate',
+  authors: [{ name: '엔피씨글로벌(주)' }],
+  creator: '엔피씨글로벌(주)',
+  publisher: '엔피씨글로벌(주)',
   robots: {
     index: true,
     follow: true,
@@ -40,23 +40,23 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'ko_KR',
-    url: 'https://hnkcreate.com',
-    title: 'hnkcreate - 웹사이트 제작 전문회사',
-    description: '브랜딩이 살아있는 반응형 홈페이지, B2B 기업 사이트, 랜딩 페이지 제작',
-    siteName: 'hnkcreate',
+    url: 'https://npcglobal.co.kr',
+    title: '엔피씨글로벌(주) - 맞춤 물류환경 솔루션',
+    description: '플라스틱 팰릿, 플라스틱 박스, 사무용품, 청소용품, 포장재료 등 맞춤 물류 솔루션',
+    siteName: '엔피씨글로벌(주)',
     images: [
       {
         url: '/images/main.png',
         width: 1200,
         height: 630,
-        alt: 'hnkcreate 메인 이미지'
+        alt: '엔피씨글로벌 메인 이미지'
       }
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'hnkcreate - 웹사이트 제작 전문회사',
-    description: '브랜딩이 살아있는 반응형 홈페이지, B2B 기업 사이트, 랜딩 페이지 제작',
+    title: '엔피씨글로벌(주) - 맞춤 물류환경 솔루션',
+    description: '플라스틱 팰릿, 플라스틱 박스, 사무용품, 청소용품, 포장재료 등 맞춤 물류 솔루션',
     images: ['/images/main.png']
   },
   icons: {

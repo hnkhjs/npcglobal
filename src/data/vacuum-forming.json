@@ -1,0 +1,21 @@
+{
+  "products": [
+    {
+      "category": "포장용품(Packing Materials)",
+      "items": [
+        {
+          "model": "Multi OPP Tape",
+          "image_url": "/images/products/packings/packing-img01.jpg"
+        },
+        {
+          "model": "보호점착 Tape",
+          "image_url": "/images/products/vacuum-forming/vacuum-forming-img02.jpg"
+        },
+        {
+          "model": "Multi Flex Stretch Film",
+          "image_url": "/images/products/vacuum-forming/vacuum-forming-img03.jpg"
+        }
+      ]
+    }
+  ]
+}

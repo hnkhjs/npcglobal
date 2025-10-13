@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "category": "의자·탁자류 (Chair & Table)",
+      "items": [
+        {
+          "model": "NGC 500",
+          "specifications": "560×612×754mm",
+          "material": "PPC",
+          "features": "적재단수 40단",
+          "image_url": "/images/products/chair-table/chair-ngc-500.jpg"
+        },
+        {
+          "model": "NGC 513",
+          "specifications": "510×390×850mm",
+          "material": "PPC",
+          "features": "적재단수 15단",
+          "image_url": "/images/products/chair-table/chair-ngc-513.jpg"
+        },
+        {
+          "model": "NGC 501",
+          "specifications": "600×550×910mm",
+          "material": "PPC",
+          "features": "적재단수 25단",
+          "image_url": "/images/products/chair-table/chair-ngc-501.jpg"
+        },
+        {
+          "model": "NGC 514",
+          "specifications": "540×385×795mm",
+          "material": "PPC",
+          "features": "적재단수 20단",
+          "image_url": "/images/products/chair-table/chair-ngc-514.jpg"
+        },
+        {
+          "model": "NGT 412",
+          "specifications": "750×750×720mm",
+          "material": "PPC",
+          "features": "다리 Steel Pipe",
+          "image_url": "/images/products/chair-table/chair-ngt-412.jpg"
+        },
+        {
+          "model": "NGT 840",
+          "specifications": "840×725mm",
+          "material": "PPC",
+          "features": "다리 Steel Pipe",
+          "image_url": "/images/products/chair-table/chair-ngt-840.jpg"
+        },
+        {
+          "model": "파라솔받침대",
+          "specifications": "425×225mm",
+          "material": "PPC",
+          "features": "Steel Pipe 체결부품 부착",
+          "image_url": "/images/products/chair-table/parasol-stand.jpg"
+        }
+      ]
+    }
+  ]
+}

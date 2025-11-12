@@ -26,7 +26,7 @@ function VacuumFormingPage() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                className: "relative h-[40vh] bg-gradient-to-r from-orange-900 to-orange-700",
+                className: "relative h-[40vh] bg-gradient-to-r from-[#2C3E50] to-[#34495E]",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute inset-0 opacity-20",
@@ -149,7 +149,7 @@ function VacuumFormingPage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                className: "py-20 bg-white",
+                className: "py-20 bg-theme-secondary",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
                     children: products.map((category, categoryIndex)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -159,7 +159,7 @@ function VacuumFormingPage() {
                                     className: "mb-8",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                            className: "text-3xl font-bold text-gray-900 mb-2",
+                                            className: "text-3xl font-bold text-theme-primary mb-2",
                                             children: category.category
                                         }, void 0, false, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/app/products/vacuum-forming/page.tsx",
@@ -167,7 +167,7 @@ function VacuumFormingPage() {
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "h-1 w-24 bg-orange-600 rounded"
+                                            className: "h-1 w-24 bg-theme-accent rounded"
                                         }, void 0, false, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/app/products/vacuum-forming/page.tsx",
                                             lineNumber: 67,
@@ -277,7 +277,7 @@ function VacuumFormingPage() {
                                                             columnNumber: 23
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                                            className: "mt-4 w-full py-2 bg-orange-600 text-white rounded hover:bg-orange-700 transition-colors text-sm font-medium",
+                                                            className: "mt-4 w-full py-2 bg-theme-accent text-white rounded hover:bg-theme-primary transition-colors text-sm font-medium",
                                                             children: "상세보기"
                                                         }, void 0, false, {
                                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/app/products/vacuum-forming/page.tsx",

@@ -1,7 +1,7 @@
 var R=require("../../../chunks/ssr/[turbopack]_runtime.js")("server/app/products/corrugated-sheet/page.js")
 R.c("server/chunks/ssr/7d26b_81fe3f85._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__864ab248._.js")
-R.c("server/chunks/ssr/[root-of-the-server]__a9db5a68._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__15d2a2d3._.js")
 R.c("server/chunks/ssr/7d26b_next_dist_client_components_43a20b60._.js")
 R.c("server/chunks/ssr/7d26b_next_dist_client_components_builtin_forbidden_a74d1e5c.js")
 R.c("server/chunks/ssr/7d26b_next_dist_client_components_builtin_unauthorized_63cae5f9.js")

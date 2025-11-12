@@ -1,5 +1,5 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faPhone, faFax, faEnvelope, faMapMarkerAlt, faBuilding } from '@fortawesome/free-solid-svg-icons'
+import { faPhone, faEnvelope, faMapMarkerAlt, faBuilding } from '@fortawesome/free-solid-svg-icons'
 
 export default function ContactSection() {
   return (

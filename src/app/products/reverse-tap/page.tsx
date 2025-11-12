@@ -34,22 +34,22 @@ export default function ReverseTapPage() {
   return (
     <div>
       {/* Hero Section with Title */}
-      <section className="relative bg-gradient-to-r from-blue-900 to-blue-700 py-16">
+      <section className="relative bg-gradient-to-r from-[#2C3E50] to-[#34495E] py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">리버스탭</h1>
-          <p className="text-xl text-blue-100">ReverseTap - 혁신적인 맥주 디스펜서</p>
+          <p className="text-xl text-gray-200">ReverseTap - 혁신적인 맥주 디스펜서</p>
         </div>
       </section>
 
       {/* Breadcrumb */}
-      <section className="py-4 bg-gray-50">
+      <section className="py-4 bg-theme-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <nav className="text-sm">
-            <Link href="/" className="text-blue-600 hover:text-blue-800">홈</Link>
-            <span className="mx-2 text-gray-400">/</span>
-            <span className="text-gray-600">제품</span>
-            <span className="mx-2 text-gray-400">/</span>
-            <span className="text-gray-900 font-medium">리버스탭</span>
+            <Link href="/" className="text-theme-accent hover:text-theme-primary">홈</Link>
+            <span className="mx-2 text-theme-muted">/</span>
+            <span className="text-theme-muted">제품</span>
+            <span className="mx-2 text-theme-muted">/</span>
+            <span className="text-theme-primary font-medium">리버스탭</span>
           </nav>
         </div>
       </section>

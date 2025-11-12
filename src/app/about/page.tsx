@@ -3,6 +3,7 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faPhone, faEnvelope, faMapMarkerAlt, faBuilding } from '@fortawesome/free-solid-svg-icons';
+import VisitUsSection from '@/components/VisitUsSection';
 
 export const metadata: Metadata = {
   title: 'About - 엔피씨글로벌(주) | 맞춤 물류환경 솔루션',
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
 
 const AboutPage = () => {
   return (
-    <div>
+    <>
       <section className="relative h-[40vh] bg-theme-primary">
         <div className="absolute inset-0">
           <Image
@@ -31,7 +32,7 @@ const AboutPage = () => {
             priority
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-[#2C3E50]/80 to-[#2C3E50]/80"></div>
+        <div className="absolute inset-0"></div>
         <div className="relative h-full flex items-center justify-center">
           <h1 className="text-4xl md:text-5xl font-bold text-white">회사소개</h1>
         </div>
@@ -125,7 +126,8 @@ const AboutPage = () => {
           </div>
         </div>
       </section>
-    </div>
+      <VisitUsSection />
+    </>
   );
 };
 

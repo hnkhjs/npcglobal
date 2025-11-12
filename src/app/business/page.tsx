@@ -10,14 +10,14 @@ export default function Business() {
       <section className="relative h-[40vh] bg-theme-primary">
         <div className="absolute inset-0">
           <Image
-            src="/images/backgrounds/background-plastic-img02.jpg"
+            src="/images/hero-img03.jpg"
             alt="Services hero"
             fill
-            className="object-cover opacity-80"
+            className="object-cover opacity-30"
             priority
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-[#2C3E50]/80 to-[#2C3E50]/80"></div>
+        <div className="absolute inset-0"></div>
         <div className="relative h-full flex items-center justify-center">
           <h1 className="text-4xl md:text-5xl font-bold text-white">사업내용</h1>
         </div>

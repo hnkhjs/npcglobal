@@ -13,7 +13,7 @@
           "material": "H/D PE",
           "features": "4방차입 양면 사용형",
           "load_capacity": "적재하중 : 1.2Ton",
-          "image_url": "/images/products/pallet/pallet-at4-110-110r.jpg"
+          "image_url": "/images/products/pallet/pallet-AT4-110-110R.jpg"
         },
         {
           "model": "AT4 117·117",
@@ -25,7 +25,7 @@
           "material": "H/D PE",
           "features": "4방차입 양면 사용형",
           "load_capacity": "적재하중 : 1.2Ton",
-          "image_url": "/images/products/pallet/pallet-at4-117-117.jpg"
+          "image_url": "/images/products/pallet/pallet-AT4-117-117.jpg"
         },
         {
           "model": "AT4 150·130",
@@ -37,7 +37,7 @@
           "material": "PPC",
           "features": "4방차입 양면 사용형",
           "load_capacity": "적재하중 : 1.2Ton",
-          "image_url": "/images/products/pallet/pallet-at4-150-130.jpg"
+          "image_url": "/images/products/pallet/pallet-AT4-150-130.jpg"
         },
         {
           "model": "AT4 135·110",
@@ -49,7 +49,7 @@
           "material": "H/D PE",
           "features": "4방차입 양면 사용형",
           "load_capacity": "적재하중 : 1.2Ton",
-          "image_url": "/images/products/pallet/pallet-at4-135-110.jpg"
+          "image_url": "/images/products/pallet/pallet-AT4-135-110.jpg"
         },
         {
           "model": "AT4F 130·130",
@@ -61,7 +61,7 @@
           "material": "H/D PE",
           "features": "4방차입 양면 사용형",
           "load_capacity": "적재하중 : 1.2Ton",
-          "image_url": "/images/products/pallet/pallet-at4f-130-130.jpg"
+          "image_url": "/images/products/pallet/pallet-AT4F-130-130.jpg"
         },
         {
           "model": "AM2 130·110",
@@ -73,7 +73,7 @@
           "material": "H/D PE",
           "features": "2방차입 양면 사용형",
           "load_capacity": "적재하중 : 1.2Ton",
-          "image_url": "/images/products/pallet/pallet-am2-130-110.jpg"
+          "image_url": "/images/products/pallet/pallet-AM2-130-110.jpg"
         },
         {
           "model": "AT4 130·110H",
@@ -85,7 +85,7 @@
           "material": "H/D PE",
           "features": "4방차입 양면 사용형",
           "load_capacity": "적재하중 : 1.2Ton",
-          "image_url": "/images/products/pallet/pallet-at4-130-110h.jpg"
+          "image_url": "/images/products/pallet/pallet-AT4-130-110H.jpg"
         },
         {
           "model": "AT4 120·120",
@@ -97,7 +97,7 @@
           "material": "H/D PE",
           "features": "4방차입 양면 사용형",
           "load_capacity": "적재하중 : 1.2Ton",
-          "image_url": "/images/products/pallet/pallet-at4-120-120.jpg"
+          "image_url": "/images/products/pallet/pallet-AT4-120-120.jpg"
         },
         {
           "model": "AT4 120·100R",
@@ -109,7 +109,7 @@
           "material": "H/D PE",
           "features": "4방차입 양면 사용형",
           "load_capacity": "적재하중 : 1.2Ton",
-          "image_url": "/images/products/pallet/pallet-at4-120-100r.jpg"
+          "image_url": "/images/products/pallet/pallet-AT4-120-100R.jpg"
         }
       ]
     },

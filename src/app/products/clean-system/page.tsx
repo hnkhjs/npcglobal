@@ -25,7 +25,7 @@ export default function CleanSystemPage() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative h-[40vh] bg-gradient-to-r from-green-900 to-green-700">
+      <section className="relative h-[40vh] bg-gradient-to-r from-[#2C3E50] to-[#34495E]">
         <div className="absolute inset-0 opacity-80">
           <Image
             src="/images/products/clean/clean-nwb-40l.jpg"
@@ -38,33 +38,33 @@ export default function CleanSystemPage() {
         <div className="relative h-full flex items-center justify-center">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">환경 (Clean System)</h1>
-            <p className="text-xl text-green-100">Clean System - 청결하고 효율적인 환경 관리 솔루션</p>
+            <p className="text-xl text-gray-200">Clean System - 청결하고 효율적인 환경 관리 솔루션</p>
           </div>
         </div>
       </section>
 
       {/* Breadcrumb */}
-      <section className="py-4 bg-gray-50">
+      <section className="py-4 bg-theme-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <nav className="text-sm">
-            <Link href="/" className="text-blue-600 hover:text-blue-800">홈</Link>
-            <span className="mx-2 text-gray-400">/</span>
-            <span className="text-gray-600">제품</span>
-            <span className="mx-2 text-gray-400">/</span>
-            <span className="text-gray-900 font-medium">환경 (Clean System)</span>
+            <Link href="/" className="text-theme-accent hover:text-theme-primary">홈</Link>
+            <span className="mx-2 text-theme-muted">/</span>
+            <span className="text-theme-muted">제품</span>
+            <span className="mx-2 text-theme-muted">/</span>
+            <span className="text-theme-primary font-medium">환경 (Clean System)</span>
           </nav>
         </div>
       </section>
 
       {/* Products by Category */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-theme-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {products.map((category, categoryIndex) => (
             <div key={categoryIndex} className="mb-16">
               {/* Category Title */}
               <div className="mb-8">
-                <h2 className="text-3xl font-bold text-gray-900 mb-2">{category.category}</h2>
-                <div className="h-1 w-24 bg-green-600 rounded"></div>
+                <h2 className="text-3xl font-bold text-theme-primary mb-2">{category.category}</h2>
+                <div className="h-1 w-24 bg-theme-accent rounded"></div>
               </div>
 
               {/* Product Grid */}
@@ -92,7 +92,7 @@ export default function CleanSystemPage() {
                           <p><span className="font-medium">특징:</span> {item.features}</p>
                         )}
                       </div>
-                      <button className="mt-4 w-full py-2 bg-green-600 text-white rounded hover:bg-green-700 transition-colors text-sm font-medium">
+                      <button className="mt-4 w-full py-2 bg-theme-accent text-white rounded hover:bg-theme-primary transition-colors text-sm font-medium">
                         상세보기
                       </button>
                     </div>

@@ -31,10 +31,10 @@ export default function ContainerPage() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative h-[40vh] bg-gradient-to-r from-[#2C3E50] to-[#34495E]">
-        <div className="absolute inset-0 opacity-20">
+      <section className="relative h-[40vh]">
+        <div className="absolute inset-0">
           <Image
-            src="/images/products/container/container_01.png"
+            src="/images/backgrounds/background-plastic-img01.jpg"
             alt="상자 제품"
             fill
             className="object-cover"
@@ -43,8 +43,8 @@ export default function ContainerPage() {
         </div>
         <div className="relative h-full flex items-center justify-center">
           <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">상자</h1>
-            <p className="text-xl text-gray-200">Container - 다양한 용도의 보관 및 운반용 상자</p>
+            <h1 className="text-4xl md:text-5xl font-bold text-gray-700 mb-4">상자</h1>
+            <p className="text-xl text-gray-500">Container - 다양한 용도의 보관 및 운반용 상자</p>
           </div>
         </div>
       </section>

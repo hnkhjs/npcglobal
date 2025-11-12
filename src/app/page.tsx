@@ -5,6 +5,7 @@ import ProductShowcaseSection from '@/components/ProductShowcaseSection'
 import ProcessSection from '@/components/ProcessSection'
 import CTABannerSection from '@/components/CTABannerSection'
 import ContactSection from '@/components/ContactSection'
+import VisitUsSection from '@/components/VisitUsSection'
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <ProcessSection />
       <CTABannerSection />
       <ContactSection />
+      <VisitUsSection />
     </>
   )
 }

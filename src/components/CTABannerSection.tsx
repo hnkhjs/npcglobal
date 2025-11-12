@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faPhone, faCalculator } from '@fortawesome/free-solid-svg-icons'
+import { faPhone } from '@fortawesome/free-solid-svg-icons'
 
 export default function CTABannerSection() {
   return (
@@ -22,10 +22,6 @@ export default function CTABannerSection() {
           <a href="#contact" className="inline-flex items-center px-8 py-4 rounded-lg bg-theme-accent text-white font-semibold hover:bg-theme-primary transition-colors shadow-lg">
             <FontAwesomeIcon icon={faPhone} className="mr-3 h-5 w-5" />
             문의하기
-          </a>
-          <a href="#contact" className="inline-flex items-center px-8 py-4 rounded-lg bg-white text-theme-primary font-semibold hover:bg-theme-secondary transition-colors shadow-lg">
-            <FontAwesomeIcon icon={faCalculator} className="mr-3 h-5 w-5" />
-            견적 문의
           </a>
         </div>
       </div>

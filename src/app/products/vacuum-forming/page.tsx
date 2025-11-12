@@ -7,9 +7,9 @@ import vacuumFormingData from '@/data/vacuum-forming.json'
 
 interface ProductItem {
   model: string
-  specifications: string
-  material: string
-  features: string
+  specifications?: string
+  material?: string
+  features?: string
   image_url: string
 }
 
@@ -25,7 +25,7 @@ export default function VacuumFormingPage() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative h-[40vh] bg-gradient-to-r from-orange-900 to-orange-700">
+      <section className="relative h-[40vh] bg-gradient-to-r from-[#2C3E50] to-[#34495E]">
         <div className="absolute inset-0 opacity-20">
           <Image
             src="/images/sample_img01.jpg"
@@ -57,14 +57,14 @@ export default function VacuumFormingPage() {
       </section>
 
       {/* Products by Category */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-theme-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {products.map((category, categoryIndex) => (
             <div key={categoryIndex} className="mb-16">
               {/* Category Title */}
               <div className="mb-8">
-                <h2 className="text-3xl font-bold text-gray-900 mb-2">{category.category}</h2>
-                <div className="h-1 w-24 bg-orange-600 rounded"></div>
+                <h2 className="text-3xl font-bold text-theme-primary mb-2">{category.category}</h2>
+                <div className="h-1 w-24 bg-theme-accent rounded"></div>
               </div>
 
               {/* Product Grid */}
@@ -92,7 +92,7 @@ export default function VacuumFormingPage() {
                           <p><span className="font-medium">특징:</span> {item.features}</p>
                         )}
                       </div>
-                      <button className="mt-4 w-full py-2 bg-orange-600 text-white rounded hover:bg-orange-700 transition-colors text-sm font-medium">
+                      <button className="mt-4 w-full py-2 bg-theme-accent text-white rounded hover:bg-theme-primary transition-colors text-sm font-medium">
                         상세보기
                       </button>
                     </div>

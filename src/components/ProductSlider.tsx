@@ -33,7 +33,7 @@ const productImages = [
 export default function ProductSlider() {
   return (
     <section className="py-16 bg-gray-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">제품 갤러리</h2>
           <p className="text-lg text-gray-600">엔피씨글로벌의 다양한 제품들을 확인해보세요</p>

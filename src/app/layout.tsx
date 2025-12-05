@@ -47,10 +47,10 @@ export const metadata: Metadata = {
     siteName: '엔피씨글로벌(주)',
     images: [
       {
-        url: '/images/main.png',
+        url: '/images/npcglobal_logo.png',
         width: 1200,
         height: 630,
-        alt: '엔피씨글로벌 메인 이미지'
+        alt: '엔피씨글로벌 로고'
       }
     ],
   },
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: '엔피씨글로벌(주) - 맞춤 물류환경 솔루션',
     description: '플라스틱 팰릿, 플라스틱 박스, 사무용품, 청소용품, 포장재료 등 맞춤 물류 솔루션',
-    images: ['/images/main.png']
+    images: ['/images/npcglobal_logo.png']
   },
   icons: {
     icon: [
@@ -82,7 +82,7 @@ export default function RootLayout({
       <body className={inter.className}>
         <div className="flex flex-col min-h-screen">
           <Header />
-          <main className="flex-grow pt-20">
+          <main className="flex-grow" style={{ paddingTop: '88px' }}>
             {children}
           </main>
           <Footer />

@@ -34,9 +34,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate
 var __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/hnk/projects/hnkcreate/npcglobal/node_modules/next/dist/client/app-dir/link.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/hnk/projects/hnkcreate/npcglobal/node_modules/next/image.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/hnk/projects/hnkcreate/npcglobal/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/hnk/projects/hnkcreate/npcglobal/node_modules/next/navigation.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/hnk/projects/hnkcreate/npcglobal/node_modules/@fortawesome/react-fontawesome/dist/index.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/hnk/projects/hnkcreate/npcglobal/node_modules/@fortawesome/free-solid-svg-icons/index.mjs [app-ssr] (ecmascript)");
 'use client';
+;
 ;
 ;
 ;
@@ -47,13 +49,55 @@ function Header() {
     const [isOpen, setIsOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
     const [isProductsOpen, setIsProductsOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
     const [isMobileProductsOpen, setIsMobileProductsOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [isScrolled, setIsScrolled] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    const pathname = (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["usePathname"])();
+    const isHomePage = pathname === '/';
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        // ページ遷移時にスクロール位置をリセット
+        if (isHomePage) {
+            window.scrollTo(0, 0);
+            // ホームページの場合は初期状態をfalseに設定
+            setIsScrolled(false);
+        } else {
+            // 他のページの場合は常に背景を表示
+            setIsScrolled(true);
+        }
+        const handleScroll = ()=>{
+            if (isHomePage) {
+                setIsScrolled(window.scrollY > 50);
+            } else {
+                setIsScrolled(true);
+            }
+        };
+        // 少し遅延を入れてからスクロール位置をチェック
+        const timeoutId = setTimeout(()=>{
+            handleScroll();
+        }, 100);
+        window.addEventListener('scroll', handleScroll, {
+            passive: true
+        });
+        return ()=>{
+            clearTimeout(timeoutId);
+            window.removeEventListener('scroll', handleScroll);
+        };
+    }, [
+        pathname,
+        isHomePage
+    ]);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
-        className: "fixed w-full bg-white shadow-md z-50",
+        className: `fixed top-0 w-full z-50 transition-all duration-300 ${isHomePage && !isScrolled ? 'bg-transparent' : 'bg-white shadow-md'}`,
+        id: "main-header",
+        style: {
+            minHeight: '88px'
+        },
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "flex justify-between h-20",
+                    className: "flex justify-between items-center",
+                    style: {
+                        minHeight: '88px'
+                    },
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "flex-shrink-0 flex items-center",
@@ -63,23 +107,23 @@ function Header() {
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                                     src: "/images/npcglobal_logo.png",
                                     alt: "엔피씨글로벌(주) 로고",
-                                    width: "120",
-                                    height: "120",
+                                    width: "150",
+                                    height: "150",
                                     className: "mr-2",
                                     priority: true
                                 }, void 0, false, {
                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                    lineNumber: 29,
+                                    lineNumber: 70,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                lineNumber: 28,
+                                lineNumber: 69,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                            lineNumber: 27,
+                            lineNumber: 68,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -87,11 +131,11 @@ function Header() {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                                     href: "/",
-                                    className: "text-theme-primary hover:text-theme-accent transition-colors font-bold text-lg",
+                                    className: `transition-colors font-bold text-lg ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-theme-primary hover:text-theme-accent'}`,
                                     children: "홈"
                                 }, void 0, false, {
                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                    lineNumber: 42,
+                                    lineNumber: 83,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -100,7 +144,7 @@ function Header() {
                                     onMouseLeave: ()=>setIsProductsOpen(false),
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                            className: "text-theme-primary hover:text-theme-accent transition-colors flex items-center px-3 py-2 rounded-md font-bold text-lg",
+                                            className: `transition-colors flex items-center px-3 py-2 rounded-md font-bold text-lg ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-theme-primary hover:text-theme-accent'}`,
                                             children: [
                                                 "제품소개",
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
@@ -108,100 +152,24 @@ function Header() {
                                                     className: "ml-1 h-3 w-3"
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 56,
+                                                    lineNumber: 108,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 52,
+                                            lineNumber: 100,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: `absolute top-full left-0 mt-0 min-w-[22rem] bg-white rounded-md shadow-lg border border-gray-200 py-2 z-50 ${isProductsOpen ? 'block' : 'hidden'}`,
+                                            className: `absolute top-full left-0 mt-0 min-w-[22rem]  bg-white rounded-md shadow-lg border border-gray-200 py-2 z-50 ${isProductsOpen ? 'block' : 'hidden'}`,
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                     className: "absolute -top-2 left-0 w-full h-2",
                                                     "aria-hidden": true
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 65,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                                    href: "/products/container",
-                                                    className: "flex items-center px-4 py-2 text-theme-primary hover:bg-theme-secondary hover:text-theme-accent transition-colors font-bold text-base",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
-                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["faBox"],
-                                                            className: "mr-3 h-4 w-4 text-theme-accent"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                            lineNumber: 70,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        "상자 (Container)"
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 66,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                                    href: "/products/chair-table",
-                                                    className: "flex items-center px-4 py-2 text-theme-primary hover:bg-theme-secondary hover:text-theme-accent transition-colors font-bold text-base",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
-                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["faChair"],
-                                                            className: "mr-3 h-4 w-4 text-theme-accent"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                            lineNumber: 77,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        "체어 & 테이블 (Chair & Table)"
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 73,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                                    href: "/products/clean-system",
-                                                    className: "flex items-center px-4 py-2 text-theme-primary hover:bg-theme-secondary hover:text-theme-accent transition-colors font-bold text-base",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
-                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["faBroom"],
-                                                            className: "mr-3 h-4 w-4 text-theme-accent"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                            lineNumber: 84,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        "환경 (Clean System)"
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 80,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                                    href: "/products/reverse-tap",
-                                                    className: "flex items-center px-4 py-2 text-theme-primary hover:bg-theme-secondary hover:text-theme-accent transition-colors font-bold text-base",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
-                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["faBeer"],
-                                                            className: "mr-3 h-4 w-4 text-theme-accent"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                            lineNumber: 91,
-                                                            columnNumber: 19
-                                                        }, this),
-                                                        "리버스탭 (ReverseTap)"
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 87,
+                                                    lineNumber: 117,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -213,14 +181,90 @@ function Header() {
                                                             className: "mr-3 h-4 w-4 text-theme-accent"
                                                         }, void 0, false, {
                                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                            lineNumber: 98,
+                                                            lineNumber: 122,
                                                             columnNumber: 19
                                                         }, this),
                                                         "파렛트 (Pallet)"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 94,
+                                                    lineNumber: 118,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                                    href: "/products/container",
+                                                    className: "flex items-center px-4 py-2 text-gray-900 hover:bg-theme-secondary hover:text-theme-accent transition-colors font-bold text-base",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
+                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["faBox"],
+                                                            className: "mr-3 h-4 w-4 text-theme-accent"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
+                                                            lineNumber: 129,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        "상자 (Container)"
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
+                                                    lineNumber: 125,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                                    href: "/products/chair-table",
+                                                    className: "flex items-center px-4 py-2 text-theme-primary hover:bg-theme-secondary hover:text-theme-accent transition-colors font-bold text-base",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
+                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["faChair"],
+                                                            className: "mr-3 h-4 w-4 text-theme-accent"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
+                                                            lineNumber: 136,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        "체어 & 데스크 (Chair & Desk)"
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
+                                                    lineNumber: 132,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                                    href: "/products/clean-system",
+                                                    className: "flex items-center px-4 py-2 text-theme-primary hover:bg-theme-secondary hover:text-theme-accent transition-colors font-bold text-base",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
+                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["faBroom"],
+                                                            className: "mr-3 h-4 w-4 text-theme-accent"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
+                                                            lineNumber: 143,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        "환경 (Clean System)"
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
+                                                    lineNumber: 139,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                                    href: "/products/reverse-tap",
+                                                    className: "flex items-center px-4 py-2 text-theme-primary hover:bg-theme-secondary hover:text-theme-accent transition-colors font-bold text-base",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
+                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["faBeer"],
+                                                            className: "mr-3 h-4 w-4 text-theme-accent"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
+                                                            lineNumber: 150,
+                                                            columnNumber: 19
+                                                        }, this),
+                                                        "리버스탭 (ReverseTap)"
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
+                                                    lineNumber: 146,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -232,14 +276,14 @@ function Header() {
                                                             className: "mr-3 h-4 w-4 text-theme-accent"
                                                         }, void 0, false, {
                                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                            lineNumber: 105,
+                                                            lineNumber: 157,
                                                             columnNumber: 19
                                                         }, this),
                                                         "단프라 (Corrugated Plastic Sheet)"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 101,
+                                                    lineNumber: 153,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -251,14 +295,14 @@ function Header() {
                                                             className: "mr-3 h-4 w-4 text-theme-accent"
                                                         }, void 0, false, {
                                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                            lineNumber: 112,
+                                                            lineNumber: 164,
                                                             columnNumber: 19
                                                         }, this),
                                                         "진공성형 (Vacuum Forming)"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 108,
+                                                    lineNumber: 160,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -270,66 +314,66 @@ function Header() {
                                                             className: "mr-3 h-4 w-4 text-theme-accent"
                                                         }, void 0, false, {
                                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                            lineNumber: 119,
+                                                            lineNumber: 171,
                                                             columnNumber: 19
                                                         }, this),
                                                         "포장용품 (Packing Materials)"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 115,
+                                                    lineNumber: 167,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 60,
+                                            lineNumber: 112,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                    lineNumber: 47,
+                                    lineNumber: 95,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                                     href: "/business",
-                                    className: "text-theme-primary hover:text-theme-accent transition-colors font-bold text-lg",
+                                    className: `transition-colors font-bold text-lg ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-theme-primary hover:text-theme-accent'}`,
                                     children: "사업내용"
                                 }, void 0, false, {
                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                    lineNumber: 125,
+                                    lineNumber: 177,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                                     href: "/about",
-                                    className: "text-theme-primary hover:text-theme-accent transition-colors font-bold text-lg",
+                                    className: `transition-colors font-bold text-lg ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-theme-primary hover:text-theme-accent'}`,
                                     children: "회사소개"
                                 }, void 0, false, {
                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                    lineNumber: 128,
+                                    lineNumber: 187,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                                     href: "/#contact",
-                                    className: "inline-flex items-center px-5 py-2.5 rounded-md bg-theme-accent text-white hover:bg-theme-primary transition-colors font-bold text-lg",
+                                    className: `inline-flex items-center px-5 py-2.5 rounded-md transition-colors font-bold text-lg ${isHomePage && !isScrolled ? 'bg-white/20 backdrop-blur-sm text-white hover:bg-white/30 border border-white/30' : 'bg-theme-accent text-white hover:bg-theme-primary'}`,
                                     children: "문의하기"
                                 }, void 0, false, {
                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                    lineNumber: 131,
+                                    lineNumber: 197,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                            lineNumber: 41,
+                            lineNumber: 82,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "md:hidden flex items-center",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                 onClick: ()=>setIsOpen(!isOpen),
-                                className: "inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-blue-600 focus:outline-none",
+                                className: `inline-flex items-center justify-center p-2 rounded-md focus:outline-none transition-colors ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-gray-700 hover:text-blue-600'}`,
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                     className: "h-6 w-6",
                                     stroke: "currentColor",
@@ -342,7 +386,7 @@ function Header() {
                                         d: "M6 18L18 6M6 6l12 12"
                                     }, void 0, false, {
                                         fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                        lineNumber: 149,
+                                        lineNumber: 221,
                                         columnNumber: 19
                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                         strokeLinecap: "round",
@@ -351,61 +395,61 @@ function Header() {
                                         d: "M4 6h16M4 12h16M4 18h16"
                                     }, void 0, false, {
                                         fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                        lineNumber: 151,
+                                        lineNumber: 228,
                                         columnNumber: 19
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                    lineNumber: 142,
+                                    lineNumber: 219,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                lineNumber: 138,
+                                lineNumber: 211,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                            lineNumber: 137,
+                            lineNumber: 210,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                    lineNumber: 26,
+                    lineNumber: 67,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                lineNumber: 25,
+                lineNumber: 66,
                 columnNumber: 7
             }, this),
             isOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "md:hidden",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white",
+                    className: `px-2 pt-2 pb-3 space-y-1 sm:px-3 transition-all duration-300 ${isHomePage && !isScrolled ? 'bg-black/80 backdrop-blur-sm' : 'bg-white'}`,
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                             href: "/",
-                            className: "block px-3 py-3 text-theme-primary hover:text-theme-accent transition-colors font-bold text-lg",
+                            className: `block px-3 py-3 transition-colors font-bold text-lg ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-theme-primary hover:text-theme-accent'}`,
                             onClick: ()=>setIsOpen(false),
                             children: "홈"
                         }, void 0, false, {
                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                            lineNumber: 163,
+                            lineNumber: 249,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                    className: "flex items-center justify-between w-full px-3 py-3 text-theme-primary hover:text-theme-accent transition-colors font-bold text-lg",
+                                    className: `flex items-center justify-between w-full px-3 py-3 transition-colors font-bold text-lg ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-theme-primary hover:text-theme-accent'}`,
                                     onClick: ()=>setIsMobileProductsOpen(!isMobileProductsOpen),
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             children: "제품소개"
                                         }, void 0, false, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 177,
+                                            lineNumber: 271,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
@@ -413,13 +457,13 @@ function Header() {
                                             className: `h-4 w-4 transition-transform ${isMobileProductsOpen ? 'rotate-180' : ''}`
                                         }, void 0, false, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 178,
+                                            lineNumber: 272,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                    lineNumber: 173,
+                                    lineNumber: 263,
                                     columnNumber: 15
                                 }, this),
                                 isMobileProductsOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -427,7 +471,7 @@ function Header() {
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                                             href: "/products/container",
-                                            className: "flex items-center px-3 py-3 text-theme-secondary hover:text-theme-accent transition-colors font-semibold text-base",
+                                            className: `flex items-center px-3 py-3 transition-colors font-semibold text-base ${isHomePage && !isScrolled ? 'text-gray-200 hover:text-white' : 'text-theme-secondary hover:text-theme-accent'}`,
                                             onClick: ()=>setIsOpen(false),
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
@@ -435,14 +479,14 @@ function Header() {
                                                     className: "mr-3 h-3 w-3 text-theme-accent"
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 191,
+                                                    lineNumber: 291,
                                                     columnNumber: 21
                                                 }, this),
                                                 "상자 (Container)"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 186,
+                                            lineNumber: 282,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -455,14 +499,14 @@ function Header() {
                                                     className: "mr-3 h-3 w-3 text-theme-accent"
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 199,
+                                                    lineNumber: 299,
                                                     columnNumber: 21
                                                 }, this),
                                                 "체어 & 테이블"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 194,
+                                            lineNumber: 294,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -475,14 +519,14 @@ function Header() {
                                                     className: "mr-3 h-3 w-3 text-theme-accent"
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 207,
+                                                    lineNumber: 307,
                                                     columnNumber: 21
                                                 }, this),
                                                 "환경 (Clean System)"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 202,
+                                            lineNumber: 302,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -495,14 +539,14 @@ function Header() {
                                                     className: "mr-3 h-3 w-3 text-theme-accent"
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 215,
+                                                    lineNumber: 315,
                                                     columnNumber: 21
                                                 }, this),
                                                 "리버스탭"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 210,
+                                            lineNumber: 310,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -515,14 +559,14 @@ function Header() {
                                                     className: "mr-3 h-3 w-3 text-theme-accent"
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 223,
+                                                    lineNumber: 323,
                                                     columnNumber: 21
                                                 }, this),
                                                 "파렛트"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 218,
+                                            lineNumber: 318,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -535,14 +579,14 @@ function Header() {
                                                     className: "mr-3 h-3 w-3 text-theme-accent"
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 231,
+                                                    lineNumber: 331,
                                                     columnNumber: 21
                                                 }, this),
                                                 "단프라"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 226,
+                                            lineNumber: 326,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -555,14 +599,14 @@ function Header() {
                                                     className: "mr-3 h-3 w-3 text-theme-accent"
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 239,
+                                                    lineNumber: 342,
                                                     columnNumber: 21
                                                 }, this),
                                                 "진공성형"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 234,
+                                            lineNumber: 337,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -575,73 +619,73 @@ function Header() {
                                                     className: "mr-3 h-3 w-3 text-theme-accent"
                                                 }, void 0, false, {
                                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                                    lineNumber: 247,
+                                                    lineNumber: 350,
                                                     columnNumber: 21
                                                 }, this),
                                                 "포장용품"
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                            lineNumber: 242,
+                                            lineNumber: 345,
                                             columnNumber: 19
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                                    lineNumber: 185,
+                                    lineNumber: 281,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                            lineNumber: 172,
+                            lineNumber: 262,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                             href: "/business",
-                            className: "block px-3 py-3 text-theme-primary hover:text-theme-accent transition-colors font-bold text-lg",
+                            className: `block px-3 py-3 transition-colors font-bold text-lg ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-theme-primary hover:text-theme-accent'}`,
                             onClick: ()=>setIsOpen(false),
                             children: "사업내용"
                         }, void 0, false, {
                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                            lineNumber: 254,
+                            lineNumber: 357,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                             href: "/about",
-                            className: "block px-3 py-3 text-theme-primary hover:text-theme-accent transition-colors font-bold text-lg",
+                            className: `block px-3 py-3 transition-colors font-bold text-lg ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-theme-primary hover:text-theme-accent'}`,
                             onClick: ()=>setIsOpen(false),
                             children: "회사소개"
                         }, void 0, false, {
                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                            lineNumber: 261,
+                            lineNumber: 368,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$hnk$2f$projects$2f$hnkcreate$2f$npcglobal$2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                             href: "/#contact",
-                            className: "block px-3 py-3 text-theme-primary hover:text-theme-accent transition-colors font-bold text-lg",
+                            className: `block px-3 py-3 transition-colors font-bold text-lg ${isHomePage && !isScrolled ? 'text-white hover:text-gray-200' : 'text-theme-primary hover:text-theme-accent'}`,
                             onClick: ()=>setIsOpen(false),
                             children: "문의하기"
                         }, void 0, false, {
                             fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                            lineNumber: 268,
+                            lineNumber: 379,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                    lineNumber: 162,
+                    lineNumber: 244,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-                lineNumber: 161,
+                lineNumber: 243,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/hnk/projects/hnkcreate/npcglobal/src/components/Header.tsx",
-        lineNumber: 24,
+        lineNumber: 59,
         columnNumber: 5
     }, this);
 }

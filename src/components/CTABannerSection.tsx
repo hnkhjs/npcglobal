@@ -15,7 +15,7 @@ export default function CTABannerSection() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#2C3E50]/80 to-[#2C3E50]/80"></div>
       </div>
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div className="relative max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">맞춤 물류 솔루션이 필요하신가요?</h3>
         <p className="text-gray-200 mb-6">고객의 물류환경에 최적화된 제품을 제안해드립니다.</p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

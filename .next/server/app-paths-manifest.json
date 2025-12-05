@@ -1,13 +1,4 @@
 {
-  "/_not-found/page": "app/_not-found/page.js",
-  "/about/page": "app/about/page.js",
   "/page": "app/page.js",
-  "/products/chair-table/page": "app/products/chair-table/page.js",
-  "/products/clean-system/page": "app/products/clean-system/page.js",
-  "/products/container/page": "app/products/container/page.js",
-  "/products/corrugated-sheet/page": "app/products/corrugated-sheet/page.js",
-  "/products/packing-materials/page": "app/products/packing-materials/page.js",
-  "/products/pallet/page": "app/products/pallet/page.js",
-  "/products/reverse-tap/page": "app/products/reverse-tap/page.js",
-  "/products/vacuum-forming/page": "app/products/vacuum-forming/page.js"
+  "/products/pallet/page": "app/products/pallet/page.js"
 }

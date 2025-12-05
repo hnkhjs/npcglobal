@@ -1,14 +1,14 @@
 {
   "/_not-found/page": "/_not-found",
-  "/products/chair-table/page": "/products/chair-table",
-  "/business/page": "/business",
-  "/products/packing-materials/page": "/products/packing-materials",
-  "/products/clean-system/page": "/products/clean-system",
-  "/products/container/page": "/products/container",
-  "/products/corrugated-sheet/page": "/products/corrugated-sheet",
   "/page": "/",
-  "/products/vacuum-forming/page": "/products/vacuum-forming",
+  "/products/corrugated-sheet/page": "/products/corrugated-sheet",
+  "/business/page": "/business",
+  "/products/container/page": "/products/container",
   "/products/pallet/page": "/products/pallet",
-  "/about/page": "/about",
-  "/products/reverse-tap/page": "/products/reverse-tap"
+  "/products/clean-system/page": "/products/clean-system",
+  "/products/chair-table/page": "/products/chair-table",
+  "/products/packing-materials/page": "/products/packing-materials",
+  "/products/vacuum-forming/page": "/products/vacuum-forming",
+  "/products/reverse-tap/page": "/products/reverse-tap",
+  "/about/page": "/about"
 }

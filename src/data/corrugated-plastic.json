@@ -33,7 +33,7 @@
           "material": "단프라",
           "features": "소형 운송용 박스",
           "color": "청색",
-          "image_url": "/images/products/corrugated/corrugated-ctbox-small.jpg"
+          "image_url": "/images/products/corrugated/corrugated-ctbox-s.jpg"
         },
         {
           "model": "CT-Box(중)",
@@ -41,7 +41,7 @@
           "material": "단프라",
           "features": "중형 운송용 박스",
           "color": "청색",
-          "image_url": "/images/products/corrugated/corrugated-ctbox-medium.jpg"
+          "image_url": "/images/products/corrugated/corrugated-ctbox-m.jpg"
         },
         {
           "model": "CT-Box(대)",
@@ -49,7 +49,7 @@
           "material": "단프라",
           "features": "대형 운송용 박스",
           "color": "청색",
-          "image_url": "/images/products/corrugated/corrugated-ctbox-large.jpg"
+          "image_url": "/images/products/corrugated/corrugated-ctbox-l.jpg"
         }
       ]
     }

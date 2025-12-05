@@ -59,7 +59,7 @@ export default function PalletPage() {
 
       {/* Breadcrumb */}
       <section className="py-4 bg-theme-secondary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           <nav className="text-sm">
             <Link href="/" className="text-theme-accent hover:text-theme-primary">홈</Link>
             <span className="mx-2 text-theme-muted">/</span>
@@ -72,7 +72,7 @@ export default function PalletPage() {
 
       {/* Products by Category */}
       <section className="py-20 bg-theme-secondary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           {products.map((category, categoryIndex) => (
             <div key={categoryIndex} className="mb-16">
               {/* Category Title */}
@@ -130,7 +130,7 @@ export default function PalletPage() {
 
       {/* CTA Section */}
       <section className="py-16 bg-blue-600">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">맞춤 파렛트 솔루션이 필요하신가요?</h3>
           <p className="text-blue-100 mb-6">고객의 물류환경에 최적화된 파렛트를 제안해드립니다.</p>
           <Link href="/#contact" className="inline-flex items-center px-6 py-3 rounded-md bg-white text-blue-700 font-semibold hover:bg-blue-50 transition-colors">

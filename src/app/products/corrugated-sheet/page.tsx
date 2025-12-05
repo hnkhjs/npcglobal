@@ -29,26 +29,32 @@ export default function CorrugatedSheetPage() {
       <section className="relative h-[40vh] bg-gradient-to-r from-[#2C3E50] to-[#34495E]">
         <div className="absolute inset-0">
           <Image
-            src="/images/backgrounds/background-plastic-img01.jpg"
+            src="/images/hero-img05.jpg"
             alt="단프라 제품"
             fill
-            className="object-cover opacity-20"
+            className="object-cover opacity-50"
             priority
           />
         </div>
         <div className="relative h-full flex items-center justify-center">
           <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">단프라 (Corrugated Plastic Sheet)</h1>
-            <p className="text-xl text-gray-200">Corrugated Plastic Sheet - 내구성과 경제성을 겸비한 포장재</p>
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              단프라 (Corrugated Plastic Sheet)
+            </h1>
+            <p className="text-xl text-gray-200">
+              Corrugated Plastic Sheet - 내구성과 경제성을 겸비한 포장재
+            </p>
           </div>
         </div>
       </section>
 
       {/* Breadcrumb */}
       <section className="py-4 bg-theme-secondary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           <nav className="text-sm">
-            <Link href="/" className="text-theme-accent hover:text-theme-primary">홈</Link>
+            <Link href="/" className="text-theme-accent hover:text-theme-primary">
+              홈
+            </Link>
             <span className="mx-2 text-theme-muted">/</span>
             <span className="text-theme-muted">제품</span>
             <span className="mx-2 text-theme-muted">/</span>
@@ -59,7 +65,7 @@ export default function CorrugatedSheetPage() {
 
       {/* Products by Category */}
       <section className="py-20 bg-theme-secondary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           {products.map((category, categoryIndex) => (
             <div key={categoryIndex} className="mb-16">
               {/* Category Title */}
@@ -87,11 +93,19 @@ export default function CorrugatedSheetPage() {
                     <div className="p-4">
                       <h3 className="font-bold text-lg text-gray-900 mb-2">{item.model}</h3>
                       <div className="space-y-1 text-sm text-gray-600">
-                        <p><span className="font-medium">규격:</span> {item.specifications}</p>
-                        <p><span className="font-medium">원료:</span> {item.material}</p>
-                        <p><span className="font-medium">색상:</span> {item.color}</p>
+                        <p>
+                          <span className="font-medium">규격:</span> {item.specifications}
+                        </p>
+                        <p>
+                          <span className="font-medium">원료:</span> {item.material}
+                        </p>
+                        <p>
+                          <span className="font-medium">색상:</span> {item.color}
+                        </p>
                         {item.features && (
-                          <p><span className="font-medium">특징:</span> {item.features}</p>
+                          <p>
+                            <span className="font-medium">특징:</span> {item.features}
+                          </p>
                         )}
                       </div>
                       <button className="mt-4 w-full py-2 bg-theme-accent text-white rounded hover:bg-theme-primary transition-colors text-sm font-medium">
@@ -108,13 +122,15 @@ export default function CorrugatedSheetPage() {
 
       {/* Features Section */}
       <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-gray-900 text-center mb-12">단프라의 주요 특징</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="bg-white p-6 rounded-lg shadow-md text-center">
               <div className="text-4xl text-purple-600 mb-4">💪</div>
               <h3 className="font-semibold text-xl text-gray-900 mb-2">내구성</h3>
-              <p className="text-gray-600">단프라 소재로 제작되어 견고하고 오래 사용할 수 있습니다.</p>
+              <p className="text-gray-600">
+                단프라 소재로 제작되어 견고하고 오래 사용할 수 있습니다.
+              </p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-md text-center">
               <div className="text-4xl text-purple-600 mb-4">💰</div>
@@ -124,12 +140,16 @@ export default function CorrugatedSheetPage() {
             <div className="bg-white p-6 rounded-lg shadow-md text-center">
               <div className="text-4xl text-purple-600 mb-4">🎨</div>
               <h3 className="font-semibold text-xl text-gray-900 mb-2">다양한 색상</h3>
-              <p className="text-gray-600">청색, 녹색 등 다양한 색상으로 용도에 맞게 선택 가능합니다.</p>
+              <p className="text-gray-600">
+                청색, 녹색 등 다양한 색상으로 용도에 맞게 선택 가능합니다.
+              </p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-md text-center">
               <div className="text-4xl text-purple-600 mb-4">📦</div>
               <h3 className="font-semibold text-xl text-gray-900 mb-2">다양한 크기</h3>
-              <p className="text-gray-600">소형부터 대형까지 다양한 크기로 용도에 맞게 선택 가능합니다.</p>
+              <p className="text-gray-600">
+                소형부터 대형까지 다양한 크기로 용도에 맞게 선택 가능합니다.
+              </p>
             </div>
           </div>
         </div>
@@ -137,10 +157,17 @@ export default function CorrugatedSheetPage() {
 
       {/* CTA Section */}
       <section className="py-16 bg-purple-600">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">맞춤 단프라 솔루션이 필요하신가요?</h3>
-          <p className="text-purple-100 mb-6">고객의 포장 요구사항에 최적화된 단프라 제품을 제안해드립니다.</p>
-          <Link href="/#contact" className="inline-flex items-center px-6 py-3 rounded-md bg-white text-purple-700 font-semibold hover:bg-purple-50 transition-colors">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
+            맞춤 단프라 솔루션이 필요하신가요?
+          </h3>
+          <p className="text-purple-100 mb-6">
+            고객의 포장 요구사항에 최적화된 단프라 제품을 제안해드립니다.
+          </p>
+          <Link
+            href="/#contact"
+            className="inline-flex items-center px-6 py-3 rounded-md bg-white text-purple-700 font-semibold hover:bg-purple-50 transition-colors"
+          >
             견적 문의
           </Link>
         </div>
@@ -148,13 +175,13 @@ export default function CorrugatedSheetPage() {
 
       {/* Product Detail Modal */}
       {selectedProduct && (
-        <div 
+        <div
           className="fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4"
           onClick={() => setSelectedProduct(null)}
         >
-          <div 
+          <div
             className="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto"
-            onClick={(e) => e.stopPropagation()}
+            onClick={e => e.stopPropagation()}
           >
             <div className="sticky top-0 bg-white border-b border-gray-200 px-6 py-4 flex justify-between items-center">
               <h2 className="text-2xl font-bold text-gray-900">{selectedProduct.model}</h2>
@@ -165,7 +192,7 @@ export default function CorrugatedSheetPage() {
                 ×
               </button>
             </div>
-            
+
             <div className="p-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 {/* Product Image */}
@@ -189,7 +216,9 @@ export default function CorrugatedSheetPage() {
                       </div>
                       <div className="flex border-b border-gray-200 py-2">
                         <span className="font-medium text-gray-700 w-1/3">규격</span>
-                        <span className="text-gray-900 w-2/3">{selectedProduct.specifications}</span>
+                        <span className="text-gray-900 w-2/3">
+                          {selectedProduct.specifications}
+                        </span>
                       </div>
                       <div className="flex border-b border-gray-200 py-2">
                         <span className="font-medium text-gray-700 w-1/3">원료</span>
@@ -212,8 +241,8 @@ export default function CorrugatedSheetPage() {
 
               {/* Action Buttons */}
               <div className="mt-8 flex gap-4">
-                <Link 
-                  href="/#contact" 
+                <Link
+                  href="/#contact"
                   className="flex-1 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors text-center font-medium"
                   onClick={() => setSelectedProduct(null)}
                 >

@@ -1,9 +1,9 @@
-'use client';
+'use client'
 
 export default function VisitUsSection() {
   return (
     <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-10">
           <h2 className="text-3xl md:text-4xl font-bold text-theme-primary">찾아오시는 길</h2>
           <p className="mt-3 text-theme-muted">부산광역시 강서구 공항로 1409번길 42 (대저1동)</p>
@@ -20,6 +20,5 @@ export default function VisitUsSection() {
         </div>
       </div>
     </section>
-  );
+  )
 }
-

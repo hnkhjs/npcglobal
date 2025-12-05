@@ -4,7 +4,7 @@ import { faComments, faLightbulb, faTruck, faHeadset } from '@fortawesome/free-s
 export default function ProcessSection() {
   return (
     <section className="py-20 bg-theme-secondary">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
           <h2 className="text-3xl md:text-4xl font-bold text-theme-primary">서비스 프로세스</h2>
           <p className="mt-4 text-lg text-theme-muted">고객 맞춤 물류 솔루션 제공 과정</p>

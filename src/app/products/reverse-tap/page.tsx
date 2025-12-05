@@ -35,7 +35,7 @@ export default function ReverseTapPage() {
     <div>
       {/* Hero Section with Title */}
       <section className="relative bg-gradient-to-r from-[#2C3E50] to-[#34495E] py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">리버스탭</h1>
           <p className="text-xl text-gray-200">ReverseTap - 혁신적인 맥주 디스펜서</p>
         </div>
@@ -43,7 +43,7 @@ export default function ReverseTapPage() {
 
       {/* Breadcrumb */}
       <section className="py-4 bg-theme-secondary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           <nav className="text-sm">
             <Link href="/" className="text-theme-accent hover:text-theme-primary">홈</Link>
             <span className="mx-2 text-theme-muted">/</span>
@@ -74,7 +74,7 @@ export default function ReverseTapPage() {
 
       {/* Features Section */}
       <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">리버스탭의 주요 특징</h2>
             <p className="text-lg text-gray-600">혁신적인 기술로 맥주 서빙의 새로운 기준을 제시합니다</p>
@@ -94,7 +94,7 @@ export default function ReverseTapPage() {
 
       {/* Benefits Summary */}
       <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-gradient-to-r from-blue-600 to-blue-800 rounded-2xl p-12 text-center">
             <h3 className="text-3xl font-bold text-white mb-6">리버스탭으로 비즈니스를 혁신하세요</h3>
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">
@@ -121,7 +121,7 @@ export default function ReverseTapPage() {
 
       {/* CTA Section */}
       <section className="py-16 bg-blue-600">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">리버스탭 도입 문의</h3>
           <p className="text-blue-100 mb-6">귀사의 매장에 리버스탭을 도입하여 경쟁력을 높이세요.</p>
           <Link href="/#contact" className="inline-flex items-center px-8 py-4 rounded-md bg-white text-blue-700 font-semibold hover:bg-blue-50 transition-colors text-lg">

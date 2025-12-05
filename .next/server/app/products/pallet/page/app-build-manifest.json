@@ -2,15 +2,15 @@
   "pages": {
     "/products/pallet/page": [
       "static/chunks/[root-of-the-server]__3f42250a._.css",
-      "static/chunks/7d26b_next_10223500._.js",
+      "static/chunks/7d26b_next_dcbb80f4._.js",
       "static/chunks/7d26b_@fortawesome_fontawesome-svg-core_index_mjs_7fc1c85c._.js",
       "static/chunks/7d26b_@fortawesome_free-solid-svg-icons_index_mjs_4ad5d3ae._.js",
       "static/chunks/7d26b_@fortawesome_react-fontawesome_dist_index_5a618ef2.js",
       "static/chunks/hnk_projects_hnkcreate_npcglobal_src_components_64b7f806._.js",
       "static/chunks/hnk_projects_hnkcreate_npcglobal_src_app_layout_tsx_1f6f15aa._.js",
-      "static/chunks/7d26b_next_dist_client_components_builtin_global-error_0da4a612.js",
+      "static/chunks/7d26b_next_dist_client_components_builtin_global-error_91ae0973.js",
       "static/chunks/hnk_projects_hnkcreate_npcglobal_src_5b96762b._.js",
-      "static/chunks/hnk_projects_hnkcreate_npcglobal_src_app_products_pallet_page_tsx_0da4a612._.js",
+      "static/chunks/hnk_projects_hnkcreate_npcglobal_src_app_products_pallet_page_tsx_91ae0973._.js",
       "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_9294ba5b._.js",
       "static/chunks/7d26b_next_dist_compiled_react-dom_fd099083._.js",
       "static/chunks/7d26b_next_dist_compiled_next-devtools_index_7d76d00a.js",

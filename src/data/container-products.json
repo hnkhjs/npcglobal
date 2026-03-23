@@ -1,7 +1,7 @@
 {
   "products": [
     {
-      "category": "NIC(엔피씨글로벌 보냉 상자류)",
+      "category": "NIC(엔피씨글로벌 보냉 컨테이너류)",
       "items": [
         {
           "model": "NISCON BP6426",
@@ -13,7 +13,7 @@
           "compression_load": "",
           "load_capacity": "20Kg",
           "material": "PPC",
-          "features": "신선식품 배송용 보냉상자",
+          "features": "신선식품 배송용 보냉컨테이너",
           "image_url": "/images/products/container/container-01.jpg"
         },
         {
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "category": "NLC(엔피씨글로벌 뚜껑 상자류)",
+      "category": "NLC(엔피씨글로벌 뚜껑 컨테이너류)",
       "items": [
         {
           "model": "NLC 4222",
@@ -106,7 +106,7 @@
           "image_url": "/images/products/container/container-nlc-904.jpg"
         },
         {
-          "model": "NLC 905 (투명상자大)",
+          "model": "NLC 905 (투명컨테이너大)",
           "capacity": "29ℓ",
           "external_dimensions": "569×363×195mm",
           "internal_dimensions": "537×334×176mm",
@@ -114,11 +114,11 @@
           "compression_load": "1,700Kg",
           "load_capacity": "",
           "material": "PP",
-          "features": "투명상자 특大: 569×363×255mm",
+          "features": "투명컨테이너 특大: 569×363×255mm",
           "image_url": "/images/products/container/container-nlc-905.jpg"
         },
         {
-          "model": "NLC 906 (투명상자小)",
+          "model": "NLC 906 (투명컨테이너小)",
           "capacity": "14ℓ",
           "external_dimensions": "363×282×195mm",
           "internal_dimensions": "338×254×176mm",
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "category": "NTC(엔피씨글로벌 공구상자류)",
+      "category": "NTC(엔피씨글로벌 공구컨테이너류)",
       "items": [
         {
           "model": "NTC 433",
@@ -591,7 +591,908 @@
           "image_url": "/images/products/container/container-ntc-851.jpg"
         }
       ]
+    },
+    {
+      "category": "NAP(농산물 상자류)",
+      "items": [
+        {
+          "model": "NAP 101",
+          "capacity": "13ℓ",
+          "external_dimensions": "545×340×180mm",
+          "internal_dimensions": "515×310×55mm",
+          "effective_internal_dimensions": "450×220×150mm",
+          "compression_load": "200kg",
+          "load_capacity": "15kg",
+          "material": "H/D PE",
+          "features": "적단놀이: 22mm",
+          "image_url": "/images/products/container/container-nap-101.jpg"
+        },
+        {
+          "model": "NAP 108N-1",
+          "capacity": "77ℓ",
+          "external_dimensions": "725x458x333mm",
+          "internal_dimensions": "668x475x221mm",
+          "effective_internal_dimensions": "850x100x90mm",
+          "compression_load": "700kg",
+          "load_capacity": "25kg",
+          "material": "H/D PE",
+          "features": "철끈 별도판매가능, 적단놀이: 88mm",
+          "image_url": "/images/products/container/container-nap-108n-1.jpg"
+        },
+        {
+          "model": "NAP 113",
+          "capacity": "42ℓ",
+          "external_dimensions": "565×355×305mm",
+          "internal_dimensions": "525×315×300mm",
+          "effective_internal_dimensions": "400×255×275mm",
+          "compression_load": "500kg",
+          "load_capacity": "20kg",
+          "material": "H/D PE",
+          "features": "철끈 별도판매가능, 적단놀이: 120mm",
+          "image_url": "/images/products/container/container-nap-113.jpg"
+        },
+        {
+          "model": "NAP 102N",
+          "capacity": "26ℓ",
+          "external_dimensions": "523×365×1180mm",
+          "internal_dimensions": "465×352×175mm",
+          "effective_internal_dimensions": "464×130×156mm",
+          "compression_load": "1,200kg",
+          "load_capacity": "20kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nap-102n.jpg"
+        },
+        {
+          "model": "NAP 109",
+          "capacity": "13ℓ",
+          "external_dimensions": "825x575x420mm",
+          "internal_dimensions": "770x520x600mm",
+          "effective_internal_dimensions": "865x495x388mm",
+          "compression_load": "1,200kg",
+          "load_capacity": "35kg",
+          "material": "H/D PE",
+          "features": "철끈 별도판매가능, 적단놀이: 158mm",
+          "image_url": "/images/products/container/container-nap-109.jpg"
+        },
+        {
+          "model": "NTC 118-15",
+          "capacity": "45-5ℓ",
+          "external_dimensions": "523×366×320mm",
+          "internal_dimensions": "455×330×313mm",
+          "effective_internal_dimensions": "475×6320.6x294mm",
+          "compression_load": "2,500kg",
+          "load_capacity": "20kg",
+          "material": "H/D PE",
+          "features": "쥐마개 부착 가능",
+          "image_url": "/images/products/container/container-ntc-118-15.jpg"
+        },
+        {
+          "model": "NAP 104-1",
+          "capacity": "28ℓ",
+          "external_dimensions": "528x568x202mm",
+          "internal_dimensions": "462x328x194mm",
+          "effective_internal_dimensions": "473x331x184mm",
+          "compression_load": "1,500kg",
+          "load_capacity": "20kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nap-104-1.jpg"
+        },
+        {
+          "model": "NAP 110",
+          "capacity": "13ℓ",
+          "external_dimensions": "825x575x420mm",
+          "internal_dimensions": "770x520x600mm",
+          "effective_internal_dimensions": "865x495x388mm",
+          "compression_load": "1,200kg",
+          "load_capacity": "35kg",
+          "material": "H/D PE",
+          "features": "철끈 별도판매가능, 적단놀이: 135mm, 비타당: 각 가능 (H264mm)",
+          "image_url": "/images/products/container/container-nap-110.jpg"
+        },
+        {
+          "model": "NAP 120",
+          "capacity": "47ℓ",
+          "external_dimensions": "523×366×320mm",
+          "internal_dimensions": "465×330×310mm",
+          "effective_internal_dimensions": "477×319×200mm",
+          "compression_load": "1,000kg",
+          "load_capacity": "20kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nap-120.jpg"
+        },
+        {
+          "model": "NAP 204N",
+          "capacity": "50ℓ",
+          "external_dimensions": "572×416×182mm",
+          "internal_dimensions": "534×378×186mm",
+          "effective_internal_dimensions": "550×327×157mm",
+          "compression_load": "1,180kg",
+          "load_capacity": "14kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nap-204n.jpg"
+        },
+        {
+          "model": "NAP 5307",
+          "capacity": "6.5ℓ",
+          "external_dimensions": "550×368×70mm",
+          "internal_dimensions": "513×337×80.2mm",
+          "effective_internal_dimensions": "550×327×52.2mm",
+          "compression_load": "700kg",
+          "load_capacity": "8kg",
+          "material": "H/D PE",
+          "features": "프로브리핑",
+          "image_url": "/images/products/container/container-nap-5307.jpg"
+        },
+        {
+          "model": "NAP 522",
+          "capacity": "33ℓ",
+          "external_dimensions": "562×365×246mm",
+          "internal_dimensions": "462×305×240mm",
+          "effective_internal_dimensions": "463×314×220mm",
+          "compression_load": "3,300kg",
+          "load_capacity": "20kg",
+          "material": "H/D PE",
+          "features": "쥐마개 부착 가능",
+          "image_url": "/images/products/container/container-nap-522.jpg"
+        },
+        {
+          "model": "NAP 5312",
+          "capacity": "17ℓ",
+          "external_dimensions": "550×356×120mm",
+          "internal_dimensions": "519×335×110mm",
+          "effective_internal_dimensions": "529×325×102mm",
+          "compression_load": "1,800kg",
+          "load_capacity": "9kg",
+          "material": "H/D PE",
+          "features": "프로브리핑",
+          "image_url": "/images/products/container/container-nap-5312.jpg"
+        },
+        {
+          "model": "NAP 4315",
+          "capacity": "13.5ℓ",
+          "external_dimensions": "462×300×190mm",
+          "internal_dimensions": "462×265×160mm",
+          "effective_internal_dimensions": "505×200×132mm",
+          "compression_load": "1,700kg",
+          "load_capacity": "6kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nap-4315.jpg"
+        }
+      ]
+    },
+    {
+      "category": "NJB(점보 박스류)",
+      "items": [
+        {
+          "model": "NJB 100",
+          "capacity": "100ℓ",
+          "external_dimensions": "685×485×415mm",
+          "internal_dimensions": "640×440×355mm",
+          "effective_internal_dimensions": "626×426×355mm",
+          "compression_load": "3,000Kg",
+          "load_capacity": "80 Kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-njb-100.jpg"
+        },
+        {
+          "model": "NJB 400G/400GC",
+          "capacity": "400ℓ",
+          "external_dimensions": "1095×795×640mm",
+          "internal_dimensions": "1005×705×620mm",
+          "effective_internal_dimensions": "980×680×600mm",
+          "compression_load": "5,000Kg 이상",
+          "load_capacity": "400Kg",
+          "material": "PPC",
+          "features": "주장 별도 판매가능, NJB-623GC: 우레탄 바퀴 부채기능(H:198), 적재단수(최대)4단, 물출구, 단백한고속, 바닥 LEA (선택옵션)",
+          "image_url": "/images/products/container/container-njb-400g-400gc.jpg"
+        },
+        {
+          "model": "NJB 600/600C",
+          "capacity": "600ℓ",
+          "external_dimensions": "1465×945×690mm",
+          "internal_dimensions": "1355×830×550mm",
+          "effective_internal_dimensions": "1330×810×520mm",
+          "compression_load": "5,000Kg 이상",
+          "load_capacity": "600 Kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-njb-600-600c.jpg"
+        },
+        {
+          "model": "NJB 200/200C",
+          "capacity": "200ℓ",
+          "external_dimensions": "860×620×530mm",
+          "internal_dimensions": "805×560×510mm",
+          "effective_internal_dimensions": "785×560×495mm",
+          "compression_load": "5,000Kg 이상",
+          "load_capacity": "200 Kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-njb-200-200c.jpg"
+        },
+        {
+          "model": "NJB 430G/430GC",
+          "capacity": "430ℓ",
+          "external_dimensions": "1100×1100×580mm",
+          "internal_dimensions": "1000×1000×460mm",
+          "effective_internal_dimensions": "960×960×440mm",
+          "compression_load": "5,000Kg 이상",
+          "load_capacity": "250Kg",
+          "material": "PPC",
+          "features": "NJB-630GC: 바퀴(H:161), 적재단수(최대)6단, 우레탄 바퀴 부채 기능 (별도판매)",
+          "image_url": "/images/products/container/container-njb-430g-430gc.jpg"
+        },
+        {
+          "model": "NJB 625G/625GC",
+          "capacity": "625ℓ",
+          "external_dimensions": "1100×1100×775mm",
+          "internal_dimensions": "1000×1000×640mm",
+          "effective_internal_dimensions": "978×978×619mm",
+          "compression_load": "5,000Kg 이상",
+          "load_capacity": "625Kg",
+          "material": "PPC",
+          "features": "NJB-625GC: 바퀴(H:161), 적재단수(최대)4단",
+          "image_url": "/images/products/container/container-njb-625g-625gc.jpg"
+        },
+        {
+          "model": "NTC 625GO/625GOC",
+          "capacity": "625ℓ",
+          "external_dimensions": "1100×1100×775mm",
+          "internal_dimensions": "1000×1000×640mm",
+          "effective_internal_dimensions": "578×978×819mm",
+          "compression_load": "5,000kg 이상",
+          "load_capacity": "625kg",
+          "material": "PPC",
+          "features": "NJB625GOC: 바퀴(H:161), 적재단수(최대)4단",
+          "image_url": "/images/products/container/container-ntc-625go-625goc.jpg"
+        },
+        {
+          "model": "NTC 625P/625PC",
+          "capacity": "625ℓ",
+          "external_dimensions": "1100×1100×775mm",
+          "internal_dimensions": "1000×1000×640mm",
+          "effective_internal_dimensions": "578×978×819mm",
+          "compression_load": "5,000kg 이상",
+          "load_capacity": "625kg",
+          "material": "PPC",
+          "features": "NJB625GOC: 바퀴(H:161), 적재단수(최대)4단,물출구:측면2EA(선택옵션)",
+          "image_url": "/images/products/container/container-ntc-625p-625pc.jpg"
+        },
+        {
+          "model": "NJB 1000/1000C",
+          "capacity": "1000ℓ",
+          "external_dimensions": "1680×1220×730mm",
+          "internal_dimensions": "1580×1130×590mm",
+          "effective_internal_dimensions": "156×1110×575mm",
+          "compression_load": "5,000kg 이상",
+          "load_capacity": "650kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-njb-1000-1000c.jpg"
+        },
+        {
+          "model": "NJB 400A/400AC",
+          "capacity": "400ℓ",
+          "external_dimensions": "1095×795×640mm",
+          "internal_dimensions": "1005×705×620mm",
+          "effective_internal_dimensions": "980×680×600mm",
+          "compression_load": "5,000Kg 이상",
+          "load_capacity": "400 Kg",
+          "material": "PPC",
+          "features": "두껑 별도 판매가능, NJB 400GC 우레탄 바퀴 부착 가능(H:198), 적재단수(최대) 4단, 물출구: 단축면 1EA, 바닥 1EA (선택옵션)",
+          "image_url": "/images/products/container/container-njb-400a-400ac.jpg"
+        },
+        {
+          "model": "NJB 430P/430PC",
+          "capacity": "430ℓ",
+          "external_dimensions": "1100×1100×580mm",
+          "internal_dimensions": "1000×1000×460mm",
+          "effective_internal_dimensions": "960×960×440mm",
+          "compression_load": "5,000Kg 이상",
+          "load_capacity": "250Kg",
+          "material": "PPC",
+          "features": "NJB 430PC: 바퀴(H:161), 적재단수(최대) 6단, 우레탄 바퀴 부착 가능 (별도판매), 물출구: 축면 2EA (선택옵션)",
+          "image_url": "/images/products/container/container-njb-430p-430pc.jpg"
+        }
+      ]
+    },
+    {
+      "category": "NTB(부품 상자류)",
+      "items": [
+        {
+          "model": "NTB 201",
+          "capacity": "1ℓ",
+          "external_dimensions": "175×105×85mm",
+          "internal_dimensions": "180×90×80mm",
+          "effective_internal_dimensions": "130×60×70mm",
+          "compression_load": "150kg",
+          "load_capacity": "2kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ntb-201.jpg"
+        },
+        {
+          "model": "NTB 203",
+          "capacity": "8ℓ",
+          "external_dimensions": "340×210×155mm",
+          "internal_dimensions": "322×190×150mm",
+          "effective_internal_dimensions": "218×113×143mm",
+          "compression_load": "50kg",
+          "load_capacity": "12kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ntb-203.jpg"
+        },
+        {
+          "model": "NTB 206",
+          "capacity": "20ℓ",
+          "external_dimensions": "500×300×200mm",
+          "internal_dimensions": "450×260×191mm",
+          "effective_internal_dimensions": "420×250×173mm",
+          "compression_load": "1,000kg",
+          "load_capacity": "15kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ntb-206.jpg"
+        },
+        {
+          "model": "NTB 202",
+          "capacity": "3ℓ",
+          "external_dimensions": "245×145×120mm",
+          "internal_dimensions": "230×125×115mm",
+          "effective_internal_dimensions": "215×165×100mm",
+          "compression_load": "250kg",
+          "load_capacity": "5kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ntb-202.jpg"
+        },
+        {
+          "model": "NTB 204",
+          "capacity": "16ℓ",
+          "external_dimensions": "455×350×146mm",
+          "internal_dimensions": "410×290×140mm",
+          "effective_internal_dimensions": "250×278×124mm",
+          "compression_load": "50kg",
+          "load_capacity": "15kg",
+          "material": "PPC",
+          "features": "당사는 연락처를 제공하고 있지 않습니다",
+          "image_url": "/images/products/container/container-ntb-204.jpg"
+        },
+        {
+          "model": "NTB 207",
+          "capacity": "30ℓ",
+          "external_dimensions": "500×300×300mm",
+          "internal_dimensions": "450×260×296mm",
+          "effective_internal_dimensions": "417×247×286mm",
+          "compression_load": "800kg",
+          "load_capacity": "15kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ntb-207.jpg"
+        },
+        {
+          "model": "NTB 202-1",
+          "capacity": "3.8ℓ",
+          "external_dimensions": "276×175×130mm",
+          "internal_dimensions": "229×152×123mm",
+          "effective_internal_dimensions": "224×166×144mm",
+          "compression_load": "200kg",
+          "load_capacity": "8kg",
+          "material": "PPC",
+          "features": "NTB 202-NTB 203 연결 기능",
+          "image_url": "/images/products/container/container-ntb-202-1.jpg"
+        },
+        {
+          "model": "NTB 205",
+          "capacity": "15ℓ",
+          "external_dimensions": "550×320×150mm",
+          "internal_dimensions": "430×260×145mm",
+          "effective_internal_dimensions": "415×247×128mm",
+          "compression_load": "700kg",
+          "load_capacity": "15kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ntb-205.jpg"
+        },
+        {
+          "model": "NTB 208",
+          "capacity": "23ℓ",
+          "external_dimensions": "550×330×200mm",
+          "internal_dimensions": "450×280×195mm",
+          "effective_internal_dimensions": "427×257×174mm",
+          "compression_load": "500kg",
+          "load_capacity": "25kg",
+          "material": "H/D PE",
+          "features": "전결운반용 부착 가능",
+          "image_url": "/images/products/container/container-ntb-208.jpg"
+        }
+      ]
+    },
+    {
+      "category": "NMP(수산물 상자류)",
+      "items": [
+        {
+          "model": "NMP 301",
+          "capacity": "5ℓ",
+          "external_dimensions": "345×310×70mm",
+          "internal_dimensions": "310×275×66mm",
+          "effective_internal_dimensions": "300×265×60mm",
+          "compression_load": "700kg",
+          "load_capacity": "8kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nmp-301.jpg"
+        },
+        {
+          "model": "NMP 304",
+          "capacity": "16ℓ",
+          "external_dimensions": "615×380×90mm",
+          "internal_dimensions": "555×350×85mm",
+          "effective_internal_dimensions": "500×327×80mm",
+          "compression_load": "1,100kg",
+          "load_capacity": "10kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nmp-304.jpg"
+        },
+        {
+          "model": "NMP 631",
+          "capacity": "21ℓ",
+          "external_dimensions": "620×395×137mm",
+          "internal_dimensions": "560×355×130mm",
+          "effective_internal_dimensions": "550×325×120mm",
+          "compression_load": "1,700kg",
+          "load_capacity": "20kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nmp-631.jpg"
+        },
+        {
+          "model": "NMP 302",
+          "capacity": "7ℓ",
+          "external_dimensions": "483×333×70mm",
+          "internal_dimensions": "453×303×66mm",
+          "effective_internal_dimensions": "433×285×52mm",
+          "compression_load": "800kg",
+          "load_capacity": "10kg",
+          "material": "H/D PE",
+          "features": "높이별 무게: 491g",
+          "image_url": "/images/products/container/container-nmp-302.jpg"
+        },
+        {
+          "model": "NMP 305",
+          "capacity": "17ℓ",
+          "external_dimensions": "700×459×86mm",
+          "internal_dimensions": "660×429×65mm",
+          "effective_internal_dimensions": "650×410×60mm",
+          "compression_load": "2,600kg",
+          "load_capacity": "20kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nmp-305.jpg"
+        },
+        {
+          "model": "NMP 5310",
+          "capacity": "18ℓ",
+          "external_dimensions": "595×370×100mm",
+          "internal_dimensions": "510×345×94mm",
+          "effective_internal_dimensions": "551×338×74mm",
+          "compression_load": "850kg",
+          "load_capacity": "14kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nmp-5310.jpg"
+        },
+        {
+          "model": "NMP 303",
+          "capacity": "9ℓ",
+          "external_dimensions": "470×320×85mm",
+          "internal_dimensions": "448×289×78mm",
+          "effective_internal_dimensions": "443×270×75mm",
+          "compression_load": "1,200kg",
+          "load_capacity": "10kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nmp-303.jpg"
+        },
+        {
+          "model": "NMP 532",
+          "capacity": "35ℓ",
+          "external_dimensions": "587×390×202mm",
+          "internal_dimensions": "553×354×193mm",
+          "effective_internal_dimensions": "523×332×183.5mm",
+          "compression_load": "1,100kg",
+          "load_capacity": "30kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nmp-532.jpg"
+        }
+      ]
+    },
+    {
+      "category": "NCC(절첩식 상자류)",
+      "items": [
+        {
+          "model": "NCC 5323",
+          "capacity": "33ℓ",
+          "external_dimensions": "550×366×230(72)mm",
+          "internal_dimensions": "516×332×212.5mm",
+          "effective_internal_dimensions": "508×324×203mm",
+          "compression_load": "1,500kg",
+          "load_capacity": "15kg",
+          "material": "PPC",
+          "features": "NCC 713 호환사용가능, GAS INJECTION, 렌탈전용색상: 녹색, 적색  ※ 렌탈전용색상은 일반판매불가",
+          "image_url": "/images/products/container/container-ncc-5323.jpg"
+        },
+        {
+          "model": "NCC 742",
+          "capacity": "57ℓ",
+          "external_dimensions": "765×482×202(70)mm",
+          "internal_dimensions": "723×440×192mm",
+          "effective_internal_dimensions": "719×436×180mm",
+          "compression_load": "1,700kg",
+          "load_capacity": "20kg",
+          "material": "PPC",
+          "features": "Name 카드 부착 기능, 덮개 별도 판매 가능",
+          "image_url": "/images/products/container/container-ncc-742.jpg"
+        },
+        {
+          "model": "NCC 702P",
+          "capacity": "46ℓ",
+          "external_dimensions": "523×366×312(82)mm",
+          "internal_dimensions": "480×325×303mm",
+          "effective_internal_dimensions": "480×325×290mm",
+          "compression_load": "600kg",
+          "load_capacity": "15kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ncc-702p.jpg"
+        },
+        {
+          "model": "NCC 5332",
+          "capacity": "49ℓ",
+          "external_dimensions": "525×375×320(90)mm",
+          "internal_dimensions": "489×339×308mm",
+          "effective_internal_dimensions": "483×333×298mm",
+          "compression_load": "1,000kg",
+          "load_capacity": "15kg",
+          "material": "PPC+POM",
+          "features": "",
+          "image_url": "/images/products/container/container-ncc-5332.jpg"
+        },
+        {
+          "model": "NCC 712",
+          "capacity": "35ℓ",
+          "external_dimensions": "530×365×262(80)mm (뚜껑포함)",
+          "internal_dimensions": "490×335×229mm",
+          "effective_internal_dimensions": "490×335×219mm",
+          "compression_load": "800kg",
+          "load_capacity": "15kg",
+          "material": "PPC",
+          "features": "명찰꽂이 부착가능, 뚜껑없이 판매가능",
+          "image_url": "/images/products/container/container-ncc-712.jpg"
+        },
+        {
+          "model": "NCC 5332CA",
+          "capacity": "53ℓ",
+          "external_dimensions": "550×366×325(75)mm",
+          "internal_dimensions": "520×336×305mm",
+          "effective_internal_dimensions": "520×336×295mm",
+          "compression_load": "2,100kg",
+          "load_capacity": "25kg",
+          "material": "PPC+POM",
+          "features": "",
+          "image_url": "/images/products/container/container-ncc-5332ca.jpg"
+        },
+        {
+          "model": "NCC 5332M",
+          "capacity": "49ℓ",
+          "external_dimensions": "525×375×320(90)mm",
+          "internal_dimensions": "489×339×311.5mm",
+          "effective_internal_dimensions": "483×333×300mm",
+          "compression_load": "1000kg",
+          "load_capacity": "10kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ncc-5332m.jpg"
+        },
+        {
+          "model": "NCC 5335",
+          "capacity": "56.5ℓ",
+          "external_dimensions": "550×366×348(75.5)mm",
+          "internal_dimensions": "515×334×336.5mm",
+          "effective_internal_dimensions": "515×334×329mm",
+          "compression_load": "400kg",
+          "load_capacity": "10kg",
+          "material": "PP,PC",
+          "features": "",
+          "image_url": "/images/products/container/container-ncc-5335.jpg"
+        },
+        {
+          "model": "NCC 5332 Cover",
+          "capacity": "49ℓ",
+          "external_dimensions": "533×383×25mm",
+          "internal_dimensions": "",
+          "effective_internal_dimensions": "",
+          "compression_load": "",
+          "load_capacity": "",
+          "material": "PPC",
+          "features": "NCC 5332 전용",
+          "image_url": "/images/products/container/container-ncc-5332-cover.jpg"
+        },
+        {
+          "model": "NCC 5433",
+          "capacity": "19ℓ",
+          "external_dimensions": "520×400×330mm",
+          "internal_dimensions": "473×363.6×315mm",
+          "effective_internal_dimensions": "469.4×359.4×106mm",
+          "compression_load": "kg",
+          "load_capacity": "30kg",
+          "material": "PPC, POM, PC",
+          "features": "도서 적재용, 펼쳐진 상태로 궤착 불가",
+          "image_url": "/images/products/container/container-ncc-5433.jpg"
+        }
+      ]
+    },
+    {
+      "category": "NBK (빵 상자류)",
+      "items": [
+        {
+          "model": "NBK 501",
+          "capacity": "27ℓ",
+          "external_dimensions": "610×400×150mm",
+          "internal_dimensions": "575×360×140mm",
+          "effective_internal_dimensions": "555×340×130mm",
+          "compression_load": "2,200Kg",
+          "load_capacity": "20Kg",
+          "material": "H/D PE",
+          "features": "바닥 구멍 없음",
+          "image_url": "/images/products/container/container-nbk-501.jpg"
+        },
+        {
+          "model": "NBK 502",
+          "capacity": "21ℓ",
+          "external_dimensions": "620×410×150mm",
+          "internal_dimensions": "585×375×135mm",
+          "effective_internal_dimensions": "565×365×125mm",
+          "compression_load": "900Kg",
+          "load_capacity": "20Kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nbk-502.jpg"
+        },
+        {
+          "model": "NBK 503",
+          "capacity": "27ℓ",
+          "external_dimensions": "595×385×150mm",
+          "internal_dimensions": "559×354×142mm",
+          "effective_internal_dimensions": "555×350×128mm",
+          "compression_load": "1,100Kg",
+          "load_capacity": "20Kg",
+          "material": "H/D PE",
+          "features": "바닥 구멍 없음",
+          "image_url": "/images/products/container/container-nbk-503.jpg"
+        },
+        {
+          "model": "NBK 504",
+          "capacity": "30ℓ",
+          "external_dimensions": "640×397×165mm",
+          "internal_dimensions": "595×360×151mm",
+          "effective_internal_dimensions": "585×350×138mm",
+          "compression_load": "1,900Kg",
+          "load_capacity": "20Kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nbk-504.jpg"
+        }
+      ]
+    },
+    {
+      "category": "NMC (다용도 상자류)",
+      "items": [
+        {
+          "model": "NMC 401",
+          "capacity": "17ℓ",
+          "external_dimensions": "430×430×140mm",
+          "internal_dimensions": "390×390×122mm",
+          "effective_internal_dimensions": "380×380×110mm",
+          "compression_load": "3,000Kg",
+          "load_capacity": "25Kg",
+          "material": "H/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-nmc-401.jpg"
+        },
+        {
+          "model": "NMC 402",
+          "capacity": "31ℓ",
+          "external_dimensions": "455×455×210mm",
+          "internal_dimensions": "410×410×200mm",
+          "effective_internal_dimensions": "400×400×190mm",
+          "compression_load": "2,800Kg",
+          "load_capacity": "30Kg",
+          "material": "H/D PE",
+          "features": "명찰꽂이 부착 가능",
+          "image_url": "/images/products/container/container-nmc-402.jpg"
+        },
+        {
+          "model": "NMC 406N",
+          "capacity": "52ℓ",
+          "external_dimensions": "555×395×312mm",
+          "internal_dimensions": "515×363×302mm",
+          "effective_internal_dimensions": "501×349×290mm",
+          "compression_load": "2,000Kg",
+          "load_capacity": "30Kg",
+          "material": "H/D PE",
+          "features": "뚜껑별도판매",
+          "image_url": "/images/products/container/container-nmc-406n.jpg"
+        },
+        {
+          "model": "NMC 409",
+          "capacity": "122ℓ",
+          "external_dimensions": "728×560×383mm",
+          "internal_dimensions": "692×508×368mm",
+          "effective_internal_dimensions": "676×508×358mm",
+          "compression_load": "3,600Kg",
+          "load_capacity": "50Kg",
+          "material": "PPC",
+          "features": "바닥구멍 8EA",
+          "image_url": "/images/products/container/container-nmc-409.jpg"
+        }
+      ]
+    },
+    {
+      "category": "NSN (S・N 상자류)",
+      "items": [
+        {
+          "model": "NSN 111-2",
+          "capacity": "24ℓ",
+          "external_dimensions": "494×344×210mm",
+          "internal_dimensions": "425×315×200mm",
+          "effective_internal_dimensions": "398×290×179mm",
+          "compression_load": "800Kg",
+          "load_capacity": "30Kg",
+          "material": "H/D PE",
+          "features": "뚜껑有, 적단높이: 90mm",
+          "image_url": "/images/products/container/container-nsn-111-2.jpg"
+        },
+        {
+          "model": "NSN 112P",
+          "capacity": "65ℓ",
+          "external_dimensions": "625×445×320mm",
+          "internal_dimensions": "610×410×310mm",
+          "effective_internal_dimensions": "482×366×296mm",
+          "compression_load": "1,800Kg",
+          "load_capacity": "30Kg",
+          "material": "PPC",
+          "features": "적단높이: 65mm",
+          "image_url": "/images/products/container/container-nsn-112p.jpg"
+        },
+        {
+          "model": "NSN 112G(A)",
+          "capacity": "65ℓ",
+          "external_dimensions": "625×445×320mm",
+          "internal_dimensions": "610×410×310mm",
+          "effective_internal_dimensions": "482×366×296mm",
+          "compression_load": "1,700Kg",
+          "load_capacity": "25Kg",
+          "material": "PPC",
+          "features": "적단높이: 65mm",
+          "image_url": "/images/products/container/container-nsn-112g-a.jpg"
+        },
+        {
+          "model": "NSN 115大",
+          "capacity": "40ℓ",
+          "external_dimensions": "654×435×207mm",
+          "internal_dimensions": "604×385×199mm",
+          "effective_internal_dimensions": "572×353×184mm",
+          "compression_load": "1,000Kg",
+          "load_capacity": "25Kg",
+          "material": "PPC",
+          "features": "기존 NTC-115大와 규격 호환 가능, 적단높이: 70mm",
+          "image_url": "/images/products/container/container-nsn-115-large.jpg"
+        }
+      ]
+    },
+    {
+      "category": "NOC (기타류)",
+      "items": [
+        {
+          "model": "NOC 104N",
+          "capacity": "20ℓ",
+          "external_dimensions": "910×750×55mm",
+          "internal_dimensions": "850×690×35mm",
+          "effective_internal_dimensions": "847×687×20mm",
+          "compression_load": "150Kg",
+          "load_capacity": "15Kg",
+          "material": "PPC",
+          "features": "멸치 건조 상자",
+          "image_url": "/images/products/container/container-noc-104n.jpg"
+        },
+        {
+          "model": "NOC 304",
+          "capacity": "",
+          "external_dimensions": "500×500×40mm",
+          "internal_dimensions": "",
+          "effective_internal_dimensions": "",
+          "compression_load": "",
+          "load_capacity": "",
+          "material": "LL/D PE",
+          "features": "",
+          "image_url": "/images/products/container/container-noc-304.jpg"
+        },
+        {
+          "model": "NOC 306",
+          "capacity": "16ℓ",
+          "external_dimensions": "상부 245×245×16mm / 하부 240×240×373mm",
+          "internal_dimensions": "231×231×365mm",
+          "effective_internal_dimensions": "205×205×360mm",
+          "compression_load": "490Kg",
+          "load_capacity": "",
+          "material": "H/D PE",
+          "features": "적단높이: 76.5mm",
+          "image_url": "/images/products/container/container-noc-306.jpg"
+        }
+      ]
+    },
+    {
+      "category": "NDT (데크트럭류)",
+      "items": [
+        {
+          "model": "NDT 201",
+          "capacity": "",
+          "external_dimensions": "1330×645×950mm",
+          "internal_dimensions": "",
+          "effective_internal_dimensions": "",
+          "compression_load": "",
+          "load_capacity": "400Kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ndt-201.jpg"
+        },
+        {
+          "model": "NDT 202",
+          "capacity": "",
+          "external_dimensions": "900×600×875mm",
+          "internal_dimensions": "",
+          "effective_internal_dimensions": "",
+          "compression_load": "",
+          "load_capacity": "300Kg",
+          "material": "PPC",
+          "features": "손잡이 없이 판매가능, 우레탄 바퀴 부착 가능",
+          "image_url": "/images/products/container/container-ndt-202.jpg"
+        },
+        {
+          "model": "NDT 203",
+          "capacity": "",
+          "external_dimensions": "",
+          "internal_dimensions": "",
+          "effective_internal_dimensions": "",
+          "compression_load": "",
+          "load_capacity": "예) NLC902: 30Kg / NMC405: 20Kg",
+          "material": "",
+          "features": "소비자의 요구에 따라 주문제작, 다단 적재 사용가능, 상자 규격에 따라 사용하중이 변함, 우레탄 바퀴 부착 가능",
+          "image_url": "/images/products/container/container-ndt-203.jpg"
+        },
+        {
+          "model": "NDT 861",
+          "capacity": "",
+          "external_dimensions": "850×600×187mm",
+          "internal_dimensions": "",
+          "effective_internal_dimensions": "",
+          "compression_load": "",
+          "load_capacity": "100Kg",
+          "material": "PPC",
+          "features": "",
+          "image_url": "/images/products/container/container-ndt-861.jpg"
+        }
+      ]
     }
   ]
 }
-

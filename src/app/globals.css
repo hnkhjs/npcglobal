@@ -4,14 +4,14 @@
 
 /* Professional Theme Colors */
 :root {
-  --color-primary: #2C3E50;      /* Navy Blue - 메인 컬러 */
-  --color-secondary: #ECF0F1;    /* Light Gray - 서브 컬러 */
-  --color-accent: #E67E22;       /* Orange - 포인트 컬러 */
-  --color-neutral-dark: #34495E; /* Deep Gray - 중립색 */
-  --color-neutral-light: #FFFFFF; /* White - 중립색 */
-  --color-text-primary: #2C3E50;   /* 텍스트 메인 */
-  --color-text-secondary: #34495E; /* 텍스트 서브 */
-  --color-text-muted: #7F8C8D;     /* 텍스트 보조 */
+  --color-primary: #2c3e50; /* Navy Blue - 메인 컬러 */
+  --color-secondary: #ecf0f1; /* Light Gray - 서브 컬러 */
+  --color-accent: #e67e22; /* Orange - 포인트 컬러 */
+  --color-neutral-dark: #34495e; /* Deep Gray - 중립색 */
+  --color-neutral-light: #ffffff; /* White - 중립색 */
+  --color-text-primary: #2c3e50; /* 텍스트 메인 */
+  --color-text-secondary: #34495e; /* 텍스트 서브 */
+  --color-text-muted: #7f8c8d; /* 텍스트 보조 */
 }
 
 @keyframes fadeIn {
@@ -89,4 +89,75 @@
 .btn-accent:hover {
   background-color: #d35400;
   transform: translateY(-1px);
+}
+
+/* Category Tabs Swiper Styles */
+.category-tabs-swiper {
+  padding: 0 40px;
+  width: 100%;
+}
+
+.category-tabs-swiper,
+.category-tabs-swiper .swiper-wrapper {
+  cursor: grab;
+  height: 100% !important;
+}
+
+.category-tabs-swiper:active,
+.category-tabs-swiper .swiper-wrapper:active {
+  cursor: grabbing;
+}
+
+.category-tabs-swiper .swiper-slide {
+  height: 100% !important;
+  display: flex;
+  align-items: stretch;
+}
+
+.category-tabs-swiper .swiper-slide button {
+  width: 100%;
+  height: 100%;
+}
+
+.category-tabs-swiper .swiper-pagination {
+  bottom: 8px !important;
+}
+
+.category-tabs-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: #d1d5db;
+  opacity: 1;
+}
+
+.category-tabs-swiper .swiper-pagination-bullet-active {
+  background-color: #2563eb;
+}
+
+.category-tabs-swiper .swiper-button-prev,
+.category-tabs-swiper .swiper-button-next {
+  width: 32px;
+  height: 32px;
+  background-color: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.category-tabs-swiper .swiper-button-prev::after,
+.category-tabs-swiper .swiper-button-next::after {
+  font-size: 14px;
+  font-weight: bold;
+  color: #374151;
+}
+
+.category-tabs-swiper .swiper-button-prev {
+  left: 0;
+}
+
+.category-tabs-swiper .swiper-button-next {
+  right: 0;
+}
+
+.category-tabs-swiper .swiper-button-disabled {
+  opacity: 0.3;
 }

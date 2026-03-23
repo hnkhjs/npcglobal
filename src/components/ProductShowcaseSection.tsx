@@ -15,9 +15,9 @@ export default function ProductShowcaseSection() {
             <div className="relative h-64 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
               <Image
                 src="/images/products/container/container-01.jpg"
-                alt="상자"
+                alt="컨테이너"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform"
+                className="object-contain group-hover:scale-105 transition-transform"
               />
               <div className="absolute top-4 right-4">
                 <div className="bg-white/90 px-3 py-2 rounded-lg flex items-center shadow-md">
@@ -32,7 +32,7 @@ export default function ProductShowcaseSection() {
               </div>
             </div>
             <div className="mt-4 text-center">
-              <h3 className="font-semibold text-lg text-theme-primary">상자</h3>
+              <h3 className="font-semibold text-lg text-theme-primary">컨테이너</h3>
               <p className="text-sm text-theme-muted">Container</p>
             </div>
           </Link>
@@ -42,7 +42,7 @@ export default function ProductShowcaseSection() {
                 src="/images/products/chair-table/chair-ngc-500.jpg"
                 alt="체어 & 테이블"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform"
+                className="object-contain group-hover:scale-105 transition-transform"
               />
               <div className="absolute top-4 right-4">
                 <div className="bg-white/90 px-3 py-2 rounded-lg flex items-center shadow-md">
@@ -67,7 +67,7 @@ export default function ProductShowcaseSection() {
                 src="/images/products/clean/clean-nwb-25.jpg"
                 alt="환경"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform"
+                className="object-contain group-hover:scale-105 transition-transform"
               />
               <div className="absolute top-4 right-4">
                 <div className="bg-white/90 px-3 py-2 rounded-lg flex items-center shadow-md">
@@ -92,7 +92,7 @@ export default function ProductShowcaseSection() {
                 src="/images/products/reversetap/reversetap-01.jpg"
                 alt="리버스탭"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform"
+                className="object-contain group-hover:scale-105 transition-transform"
               />
               <div className="absolute top-4 right-4">
                 <div className="bg-white/90 px-3 py-2 rounded-lg flex items-center shadow-md">
@@ -119,7 +119,7 @@ export default function ProductShowcaseSection() {
                 src="/images/products/pallet/pallet-ho4-100-100e-3.jpg"
                 alt="파렛트"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform"
+                className="object-contain group-hover:scale-105 transition-transform"
               />
               <div className="absolute top-4 right-4">
                 <div className="bg-white/90 px-3 py-2 rounded-lg flex items-center shadow-md">
@@ -144,7 +144,7 @@ export default function ProductShowcaseSection() {
                 src="/images/products/corrugated/corrugated-atype.jpg"
                 alt="단프라"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform"
+                className="object-contain group-hover:scale-105 transition-transform"
               />
               <div className="absolute top-4 right-4">
                 <div className="bg-white/90 px-3 py-2 rounded-lg flex items-center shadow-md">
@@ -169,7 +169,7 @@ export default function ProductShowcaseSection() {
                 src="/images/products/vacuum-forming/vacuum-forming-img02.jpg"
                 alt="진공성형"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform"
+                className="object-contain group-hover:scale-105 transition-transform"
               />
               <div className="absolute top-4 right-4">
                 <div className="bg-white/90 px-3 py-2 rounded-lg flex items-center shadow-md">
@@ -194,7 +194,7 @@ export default function ProductShowcaseSection() {
                 src="/images/products/packing/packing-img01.jpg"
                 alt="포장용품"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform"
+                className="object-contain group-hover:scale-105 transition-transform"
               />
               <div className="absolute top-4 right-4">
                 <div className="bg-white/90 px-3 py-2 rounded-lg flex items-center shadow-md">

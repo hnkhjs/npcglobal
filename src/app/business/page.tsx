@@ -44,16 +44,16 @@ export default function Business() {
               </ul>
             </div>
 
-            {/* 상자 */}
+            {/* 컨테이너 */}
             <div className="text-left p-6">
               <div className="flex items-center justify-center mb-6">
                 <div className="w-16 h-16 bg-theme-accent rounded-full flex items-center justify-center mr-4">
                   <FontAwesomeIcon icon={faBox} className="h-8 w-8 text-white" />
                 </div>
-                <h2 className="text-3xl font-bold text-theme-primary">상자</h2>
+                <h2 className="text-3xl font-bold text-theme-primary">컨테이너</h2>
               </div>
               <p className="text-theme-muted mb-6">
-                보관 및 운반용 플라스틱 상자로 다양한 크기와 용도로 제작됩니다.
+                보관 및 운반용 플라스틱 컨테이너로 다양한 크기와 용도로 제작됩니다.
               </p>
               <ul className="space-y-3 text-theme-muted text-left">
                 <li>• 다양한 크기와 용도로 제작</li>

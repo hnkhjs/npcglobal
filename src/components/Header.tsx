@@ -127,7 +127,7 @@ export default function Header() {
                   className="flex items-center px-4 py-2 text-gray-900 hover:bg-theme-secondary hover:text-theme-accent transition-colors font-bold text-base"
                 >
                   <FontAwesomeIcon icon={faBox} className="mr-3 h-4 w-4 text-theme-accent" />
-                  상자 (Container)
+                  컨테이너 (Container)
                 </Link>
                 <Link
                   href="/products/chair-table"
@@ -280,28 +280,48 @@ export default function Header() {
               {isMobileProductsOpen && (
                 <div className="ml-4 mt-1 space-y-1 min-w-[18rem]">
                   <Link
+                    href="/products/pallet"
+                    className={`flex items-center px-3 py-3 transition-colors font-semibold text-base ${
+                      isHomePage && !isScrolled
+                        ? 'text-white hover:text-gray-300'
+                        : 'text-gray-700 hover:text-theme-accent'
+                    }`}
+                    onClick={() => setIsOpen(false)}
+                  >
+                    <FontAwesomeIcon icon={faPallet} className="mr-3 h-3 w-3 text-theme-accent" />
+                    파렛트 (Pallet)
+                  </Link>
+                  <Link
                     href="/products/container"
                     className={`flex items-center px-3 py-3 transition-colors font-semibold text-base ${
                       isHomePage && !isScrolled
-                        ? 'text-gray-200 hover:text-white'
-                        : 'text-theme-secondary hover:text-theme-accent'
+                        ? 'text-white hover:text-gray-300'
+                        : 'text-gray-700 hover:text-theme-accent'
                     }`}
                     onClick={() => setIsOpen(false)}
                   >
                     <FontAwesomeIcon icon={faBox} className="mr-3 h-3 w-3 text-theme-accent" />
-                    상자 (Container)
+                    컨테이너 (Container)
                   </Link>
                   <Link
                     href="/products/chair-table"
-                    className="flex items-center px-3 py-3 text-theme-secondary hover:text-theme-accent transition-colors font-semibold text-base"
+                    className={`flex items-center px-3 py-3 transition-colors font-semibold text-base ${
+                      isHomePage && !isScrolled
+                        ? 'text-white hover:text-gray-300'
+                        : 'text-gray-700 hover:text-theme-accent'
+                    }`}
                     onClick={() => setIsOpen(false)}
                   >
                     <FontAwesomeIcon icon={faChair} className="mr-3 h-3 w-3 text-theme-accent" />
-                    체어 & 테이블
+                    체어 & 데스크 (Chair & Desk)
                   </Link>
                   <Link
                     href="/products/clean-system"
-                    className="flex items-center px-3 py-3 text-theme-secondary hover:text-theme-accent transition-colors font-semibold text-base"
+                    className={`flex items-center px-3 py-3 transition-colors font-semibold text-base ${
+                      isHomePage && !isScrolled
+                        ? 'text-white hover:text-gray-300'
+                        : 'text-gray-700 hover:text-theme-accent'
+                    }`}
                     onClick={() => setIsOpen(false)}
                   >
                     <FontAwesomeIcon icon={faBroom} className="mr-3 h-3 w-3 text-theme-accent" />
@@ -309,46 +329,54 @@ export default function Header() {
                   </Link>
                   <Link
                     href="/products/reverse-tap"
-                    className="flex items-center px-3 py-3 text-theme-secondary hover:text-theme-accent transition-colors font-semibold text-base"
+                    className={`flex items-center px-3 py-3 transition-colors font-semibold text-base ${
+                      isHomePage && !isScrolled
+                        ? 'text-white hover:text-gray-300'
+                        : 'text-gray-700 hover:text-theme-accent'
+                    }`}
                     onClick={() => setIsOpen(false)}
                   >
                     <FontAwesomeIcon icon={faBeer} className="mr-3 h-3 w-3 text-theme-accent" />
-                    리버스탭
-                  </Link>
-                  <Link
-                    href="/products/pallet"
-                    className="flex items-center px-3 py-3 text-theme-secondary hover:text-theme-accent transition-colors font-semibold text-base"
-                    onClick={() => setIsOpen(false)}
-                  >
-                    <FontAwesomeIcon icon={faPallet} className="mr-3 h-3 w-3 text-theme-accent" />
-                    파렛트
+                    리버스탭 (ReverseTap)
                   </Link>
                   <Link
                     href="/products/corrugated-sheet"
-                    className="flex items-center px-3 py-3 text-theme-secondary hover:text-theme-accent transition-colors font-semibold text-base"
+                    className={`flex items-center px-3 py-3 transition-colors font-semibold text-base ${
+                      isHomePage && !isScrolled
+                        ? 'text-white hover:text-gray-300'
+                        : 'text-gray-700 hover:text-theme-accent'
+                    }`}
                     onClick={() => setIsOpen(false)}
                   >
                     <FontAwesomeIcon
                       icon={faLayerGroup}
                       className="mr-3 h-3 w-3 text-theme-accent"
                     />
-                    단프라
+                    단프라 (Corrugated Plastic Sheet)
                   </Link>
                   <Link
                     href="/products/vacuum-forming"
-                    className="flex items-center px-3 py-3 text-theme-secondary hover:text-theme-accent transition-colors font-semibold text-base"
+                    className={`flex items-center px-3 py-3 transition-colors font-semibold text-base ${
+                      isHomePage && !isScrolled
+                        ? 'text-white hover:text-gray-300'
+                        : 'text-gray-700 hover:text-theme-accent'
+                    }`}
                     onClick={() => setIsOpen(false)}
                   >
                     <FontAwesomeIcon icon={faIndustry} className="mr-3 h-3 w-3 text-theme-accent" />
-                    진공성형
+                    진공성형 (Vacuum Forming)
                   </Link>
                   <Link
                     href="/products/packing-materials"
-                    className="flex items-center px-3 py-3 text-theme-secondary hover:text-theme-accent transition-colors font-semibold text-base"
+                    className={`flex items-center px-3 py-3 transition-colors font-semibold text-base ${
+                      isHomePage && !isScrolled
+                        ? 'text-white hover:text-gray-300'
+                        : 'text-gray-700 hover:text-theme-accent'
+                    }`}
                     onClick={() => setIsOpen(false)}
                   >
                     <FontAwesomeIcon icon={faGift} className="mr-3 h-3 w-3 text-theme-accent" />
-                    포장용품
+                    포장용품 (Packing Materials)
                   </Link>
                 </div>
               )}

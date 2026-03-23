@@ -1,43 +1,40 @@
 # Dependencies
-node_modules
+node_modules/
 /.pnp
-.pnp.js
-
-# Testing
-/coverage
+.pnp.*
+.yarn/
 
 # Next.js
 /.next/
 /out/
-/build
-/dist
+/build/
+/dist/
 
-# Production
-/build
+# Env
+.env
+.env*.local
 
-# Misc
-.DS_Store
-*.pem
-
-# Debug
+# Debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# Local env files
-.env*.local
-.env
-.env.development.local
-.env.test.local
-.env.production.local
-
-# Vercel
-.vercel
-
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Vercel
+.vercel/
+
+# Turbo
+.turbo/
 
 # IDE
 .idea/
@@ -50,11 +47,6 @@ next-env.d.ts
 .DS_Store
 Thumbs.db
 
-# Firebase
-.firebase/
-firebase-debug.log
-firestore-debug.log
-ui-debug.log
-
-# Turbo
-.turbo
+# Misc
+*.pem
+*.log

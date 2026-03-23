@@ -56,8 +56,17 @@ const AboutPage = () => {
             {/* Right: Company Description */}
             <div className="space-y-6">
               <div className="text-center md:text-left mb-6">
-                <p className="text-3xl md:text-4xl text-theme-muted text-center font-black">
-                  물류시스템 표준을 높이다
+                <p
+                  className="flex items-center justify-center md:justify-start gap-3 text-[5.2vw] md:text-[1.65vw] font-bold tracking-wide whitespace-nowrap"
+                  style={{ color: '#bfa100' }}
+                >
+                  <span className="self-stretch w-[2px] md:w-[3px] bg-current flex-shrink-0"></span>
+                  <span>
+                    신뢰로 쌓아가는 선택의 기준,
+                    <br className="md:hidden" />
+                    엔피씨글로벌(주)
+                  </span>
+                  <span className="self-stretch w-[2px] md:w-[3px] bg-current flex-shrink-0"></span>
                 </p>
               </div>
 

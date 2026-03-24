@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Firebase 배포",
+  "description": "Next.js 빌드 후 Firebase Hosting에 배포합니다. Agent Hooks 패널에서 버튼을 클릭하면 실행됩니다.",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Run `npm run build` first. If the build succeeds, then run `npx firebase deploy --only hosting`. Report the result to the user including the Hosting URL."
+  }
+}

@@ -16,7 +16,7 @@ export default function HeroSection() {
       <div className="relative h-full flex flex-col items-center justify-center">
         <div className="text-center space-y-8 max-w-5xl mx-auto px-4">
           <p
-            className="flex items-center justify-center gap-3 md:gap-4 text-2xl md:text-4xl font-bold tracking-wide"
+            className="flex items-center justify-center gap-3 md:gap-4 text-xl md:text-4xl font-bold tracking-wide"
             style={{ color: '#bfa100' }}
           >
             <span className="self-stretch w-[3px] bg-current flex-shrink-0"></span>

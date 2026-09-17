@@ -4,6 +4,7 @@ import type { Metadata } from 'next'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faPhone, faEnvelope, faMapMarkerAlt, faBuilding } from '@fortawesome/free-solid-svg-icons'
 import VisitUsSection from '@/components/VisitUsSection'
+import CompanyVideo from '@/components/CompanyVideo'
 
 export const metadata: Metadata = {
   title: 'About - 엔피씨글로벌(주) | 맞춤 물류환경 솔루션',
@@ -38,6 +39,8 @@ const AboutPage = () => {
           <h1 className="text-4xl md:text-5xl font-bold text-white">회사소개</h1>
         </div>
       </section>
+      {/* Company intro video directly under the hero image */}
+      <CompanyVideo backgroundColor="bg-gray-50" />
       <section className="py-20">
         <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* 2 Column Layout */}
